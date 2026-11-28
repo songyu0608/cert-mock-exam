@@ -8,6 +8,7 @@ import {
   questionsFileSchema,
 } from '../data/schema.ts';
 import { flattenAll, flattenQuestion, itemSummary, stemLead } from './items.ts';
+import { prepareSession } from './prepareSession.ts';
 import {
   allocate,
   createSession,
@@ -27,10 +28,10 @@ import {
   toggleStrike,
 } from './session.ts';
 
-const load = (id: string) => ({
-  exam: examSchema.parse(JSON.parse(readFileSync(`exams/${id}/exam.json`, 'utf8'))),
+const load = (id: string, root = 'exams') => ({
+  exam: examSchema.parse(JSON.parse(readFileSync(`${root}/${id}/exam.json`, 'utf8'))),
   questions: questionsFileSchema.parse(
-    JSON.parse(readFileSync(`exams/${id}/questions.json`, 'utf8')),
+    JSON.parse(readFileSync(`${root}/${id}/questions.json`, 'utf8')),
   ),
 });
 
@@ -65,6 +66,21 @@ describe('실전 모의고사 출제', () => {
     const { exam } = load('aws-aib-c01');
     expect(mockMinutes(exam, 65)).toBe(130);
     expect(mockMinutes(exam, 50)).toBe(100);
+  });
+});
+
+describe('복합 문항의 연습·오답 출제', () => {
+  const { exam, questions } = load('sample-all-types', 'tests/fixtures/exams');
+
+  it('연습 목표 개수를 넘더라도 마지막 사례의 하위 문항을 함께 낸다', () => {
+    const pool = questions.filter((q) => q.id === 's-case');
+    const session = prepareSession(exam, pool, { mode: 'practice', count: 1 });
+    expect(session.itemKeys).toEqual(['s-case#1', 's-case#2']);
+  });
+
+  it('오답 다시 풀기에서는 같은 사례의 하위 문항 중 틀린 키만 낸다', () => {
+    const session = prepareSession(exam, questions, { mode: 'review', wrongKeys: ['s-case#2'] });
+    expect(session.itemKeys).toEqual(['s-case#2']);
   });
 });
 

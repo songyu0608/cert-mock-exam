@@ -12,100 +12,15 @@ import {
   type SetStateAction,
 } from 'react';
 import type { Exam } from '../data/schema.ts';
-import { itemSummary, stemLead, type Item, type ItemBody } from '../lib/items.ts';
-import { correctCount, isTouched, type Answer } from '../lib/scoring.ts';
+import type { Item } from '../lib/items.ts';
+import type { Answer } from '../lib/scoring.ts';
 import { sessionLabel, toggleStrike, type Session } from '../lib/session.ts';
-import { Markdown } from './Markdown.tsx';
 import { QuestionView } from './QuestionView.tsx';
+import { SessionChoices } from './SessionChoices.tsx';
+import { SessionReview } from './SessionReview.tsx';
+import { SubmitDialog } from './SubmitDialog.tsx';
 import { Timer } from './Timer.tsx';
-
-const KEYS = 'ABCDEFGHIJKLMNOP';
-
-// 화면 문구는 시험 언어를 따른다(일본어 시험은 실제 시험처럼 일본어).
-const LABELS = {
-  ja: {
-    home: 'サイトのホーム',
-    pos: (n: number, total: number) => `問題 ${n} / ${total}`,
-    num: (n: number) => `問題 ${n}`,
-    left: '残り時間',
-    show: '表示',
-    hide: '非表示',
-    flag: 'フラグ',
-    pause: '一時停止',
-    resume: '再開',
-    pausedTitle: '一時停止中',
-    pausedBody: '残り時間は止まっています。問題は再開するまで表示されません。',
-    review: 'レビュー',
-    prev: '前の問題',
-    next: '次の問題',
-    submit: '問題提出',
-    scenario: 'シナリオ',
-    pick: (n: number) => `${n}つ選択してください。`,
-    hint: '行をクリックすると、その問題に移動します。',
-    answered: '回答済み',
-    unanswered: '未回答',
-    colNo: 'No',
-    colQ: '問題',
-    colFlag: 'フラグ',
-    goTo: (n: number, flagged: boolean, answered: boolean) =>
-      `問題 ${n}${answered ? '' : '、未回答'}${flagged ? '、フラグあり' : ''}に移動`,
-    saveFailed: '結果を保存できませんでした。',
-    saveFailedBody:
-      'ブラウザの保存容量が足りないか、保存がブロックされている可能性があります。解答はそのまま残っているので、保存容量を空けてからもう一度提出してください。',
-    retry: 'もう一度提出',
-    confirmTitle: '問題を提出しますか？',
-    confirmBody: (unanswered: number, flagged: number) =>
-      `提出すると採点して試験を終了します。${
-        unanswered ? `未回答が ${unanswered} 問あります。` : 'すべての問題に回答しました。'
-      }${flagged ? `フラグ付きの問題が ${flagged} 問あります。` : ''}`,
-    confirmNote: '提出すると、試験に戻ることはできません。',
-    yes: 'はい',
-    no: 'いいえ',
-    strike: (k: string) => `選択肢 ${k} に取り消し線を引く`,
-    unstrike: (k: string) => `選択肢 ${k} の取り消し線を外す`,
-  },
-  ko: {
-    home: '사이트 홈',
-    pos: (n: number, total: number) => `문항 ${n} / ${total}`,
-    num: (n: number) => `문항 ${n}`,
-    left: '남은 시간',
-    show: '표시',
-    hide: '숨기기',
-    flag: '플래그',
-    pause: '일시정지',
-    resume: '재개',
-    pausedTitle: '일시정지 중',
-    pausedBody: '남은 시간이 멈춰 있습니다. 문항은 재개할 때까지 보이지 않습니다.',
-    review: '검토',
-    prev: '이전 문항',
-    next: '다음 문항',
-    submit: '제출',
-    scenario: '시나리오',
-    pick: (n: number) => (n === 1 ? '하나를 고르십시오.' : `${n}개를 고르십시오.`),
-    hint: '줄을 누르면 그 문항으로 이동합니다.',
-    answered: '답함',
-    unanswered: '안 답함',
-    colNo: '번호',
-    colQ: '문항',
-    colFlag: '플래그',
-    goTo: (n: number, flagged: boolean, answered: boolean) =>
-      `${n}번${answered ? '' : ', 안 답함'}${flagged ? ', 플래그' : ''}으로 이동`,
-    saveFailed: '결과를 저장하지 못했습니다.',
-    saveFailedBody:
-      '브라우저 저장 공간이 부족하거나 저장이 막혀 있을 수 있습니다. 푼 내용은 그대로 남아 있으니, 저장 공간을 정리한 뒤 다시 제출하세요.',
-    retry: '다시 제출',
-    confirmTitle: '제출하시겠습니까?',
-    confirmBody: (unanswered: number, flagged: number) =>
-      `제출하면 채점하고 끝납니다. ${
-        unanswered ? `답하지 않은 문항이 ${unanswered}개 있습니다.` : '모든 문항에 답했습니다.'
-      }${flagged ? ` 플래그한 문항이 ${flagged}개 있습니다.` : ''}`,
-    confirmNote: '제출하면 시험으로 돌아갈 수 없습니다.',
-    yes: '예',
-    no: '아니요',
-    strike: (k: string) => `${k} 보기에 취소선 긋기`,
-    unstrike: (k: string) => `${k} 보기의 취소선 걷기`,
-  },
-};
+import { splitSessionLabels } from './splitSessionLabels.ts';
 
 interface Props {
   exam: Exam;
@@ -140,7 +55,7 @@ export function SplitSession({
   onSubmit,
   saveFailed,
 }: Props) {
-  const t = exam.lang === 'ja' ? LABELS.ja : LABELS.ko;
+  const t = splitSessionLabels(exam.lang);
   const [review, setReview] = useState(false);
   const [confirming, setConfirming] = useState(false);
   const [scenarioOpen, setScenarioOpen] = useState(true);
@@ -148,8 +63,6 @@ export function SplitSession({
   const qRef = useRef<HTMLElement>(null);
   const scRef = useRef<HTMLElement>(null);
   const stageRef = useRef<HTMLElement>(null);
-  const noRef = useRef<HTMLButtonElement>(null);
-  const yesRef = useRef<HTMLButtonElement>(null);
   const submitRef = useRef<HTMLButtonElement>(null);
   const wasConfirming = useRef(false);
 
@@ -184,25 +97,6 @@ export function SplitSession({
     wasConfirming.current = confirming;
   }, [confirming]);
 
-  useEffect(() => {
-    if (!confirming) return;
-    noRef.current?.focus();
-    // 확인창이 열린 동안 배경은 inert로 막고, Tab은 いいえ·はい 사이에서만 돈다.
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setConfirming(false);
-      if (e.key !== 'Tab') return;
-      const first = noRef.current;
-      const last = yesRef.current;
-      const at = document.activeElement;
-      if (e.shiftKey ? at === first || at !== last : at === last || at !== first) {
-        e.preventDefault();
-        (e.shiftKey ? last : first)?.focus();
-      }
-    };
-    document.addEventListener('keydown', onKey);
-    return () => document.removeEventListener('keydown', onKey);
-  }, [confirming]);
-
   // 일시정지하면 재개 버튼으로 포커스를 옮긴다(가려진 문제 칸에 포커스가 남지 않게).
   useEffect(() => {
     if (paused) resumeRef.current?.focus();
@@ -226,7 +120,6 @@ export function SplitSession({
   const choiceBody =
     !item.context && (body.type === 'single' || body.type === 'multi') ? body : undefined;
   // 시나리오가 없는 시험은 왼쪽 칸 없이 한 칸으로 그린다.
-  // 이때 レビュー의 問題 칸은 summary(정답 단서가 될 수 있음) 대신 지문 첫 문장으로 문항을 가리킨다.
   const onePane = exam.scenarios.length === 0;
   const num = (
     <h2 className="sv-num" id="sv-num">
@@ -331,69 +224,14 @@ export function SplitSession({
           aria-labelledby="sv-review-h"
           inert={confirming}
         >
-          <div className="sv-review-in">
-            <div className="sv-review-head">
-              <h2 id="sv-review-h">{t.review}</h2>
-              <div className="sv-stats">
-                <span>
-                  {t.answered} <b>{answeredCount}</b> / {total}
-                </span>
-                <span>
-                  {t.unanswered} <b>{total - answeredCount}</b>
-                </span>
-                <span>
-                  {t.flag} <b>{flagCount}</b>
-                </span>
-              </div>
-            </div>
-            <p className="sv-hint">{t.hint}</p>
-            <div className="sv-table">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col" className="c-no">
-                      {t.colNo}
-                    </th>
-                    <th scope="col">{t.colQ}</th>
-                    <th scope="col" className="c-flag">
-                      {t.colFlag}
-                    </th>
-                  </tr>
-                </thead>
-                <tbody lang={exam.lang}>
-                  {session.itemKeys.map((k, n) => {
-                    const it = itemsByKey.get(k);
-                    const f = !!session.flagged[k];
-                    const locked = !!session.locked[k];
-                    const answered = isTouched(session.answers[k], session.views[k]);
-                    return (
-                      <tr
-                        key={k}
-                        className={`${n === i ? 'cur' : ''}${locked ? ' locked' : ''}`}
-                        tabIndex={locked ? -1 : 0}
-                        aria-disabled={locked || undefined}
-                        aria-label={t.goTo(n + 1, f, answered)}
-                        onClick={() => jump(n)}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Enter' || e.key === ' ') {
-                            e.preventDefault();
-                            jump(n);
-                          }
-                        }}
-                      >
-                        <td className="c-no">
-                          <span className="sv-no">{n + 1}</span>
-                          {!answered && <span className="sv-unans">{t.unanswered}</span>}
-                        </td>
-                        <td>{it ? (onePane ? stemLead(it) : itemSummary(it)) : '—'}</td>
-                        <td className="c-flag">{f ? '✓' : ''}</td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
-            </div>
-          </div>
+          <SessionReview
+            exam={exam}
+            session={session}
+            itemsByKey={itemsByKey}
+            answeredCount={answeredCount}
+            flagCount={flagCount}
+            onJump={jump}
+          />
         </main>
       ) : (
         <main className={`sv-stage${onePane ? ' one' : ''}`} ref={stageRef} inert={confirming}>
@@ -427,27 +265,14 @@ export function SplitSession({
             <div className="sv-pane-in">
               {onePane && num}
               {choiceBody ? (
-                <div lang={exam.lang}>
-                  <div className="q-text">
-                    <Markdown>{choiceBody.stem}</Markdown>
-                  </div>
-                  <p className="q-inst">{t.pick(correctCount(choiceBody))}</p>
-                  <Choices
-                    body={choiceBody}
-                    order={
-                      session.views[key]?.type === choiceBody.type
-                        ? (session.views[key] as { order: number[] }).order
-                        : choiceBody.options.map((_, n) => n)
-                    }
-                    answer={session.answers[key]!}
-                    struck={session.struck?.[key] ?? []}
-                    locked={!!session.locked[key]}
-                    name={key}
-                    onChange={onAnswer}
-                    onStrike={strike}
-                    labels={t}
-                  />
-                </div>
+                <SessionChoices
+                  body={choiceBody}
+                  session={session}
+                  itemKey={key}
+                  lang={exam.lang}
+                  onChange={onAnswer}
+                  onStrike={strike}
+                />
               ) : (
                 // 시나리오형 시험에 다른 유형이 섞이면 기존 문항 화면으로 그린다.
                 <QuestionView
@@ -508,131 +333,17 @@ export function SplitSession({
       </footer>
 
       {confirming && (
-        <div
-          className="sv-modal-bg"
-          onClick={(e) => {
-            if (e.target === e.currentTarget) setConfirming(false);
+        <SubmitDialog
+          lang={exam.lang}
+          unanswered={total - answeredCount}
+          flagged={flagCount}
+          onCancel={() => setConfirming(false)}
+          onSubmit={() => {
+            setConfirming(false);
+            onSubmit();
           }}
-        >
-          <div
-            className="sv-modal"
-            role="alertdialog"
-            aria-modal="true"
-            aria-labelledby="sv-confirm-h"
-            aria-describedby="sv-confirm-p"
-          >
-            <h3 id="sv-confirm-h">{t.confirmTitle}</h3>
-            <p id="sv-confirm-p">{t.confirmBody(total - answeredCount, flagCount)}</p>
-            <p className="sv-modal-note">{t.confirmNote}</p>
-            <div className="sv-modal-btns">
-              <button
-                type="button"
-                className="btn"
-                ref={noRef}
-                onClick={() => setConfirming(false)}
-              >
-                {t.no}
-              </button>
-              <button
-                type="button"
-                className="btn primary"
-                ref={yesRef}
-                onClick={() => {
-                  setConfirming(false);
-                  onSubmit();
-                }}
-              >
-                {t.yes}
-              </button>
-            </div>
-          </div>
-        </div>
+        />
       )}
-    </div>
-  );
-}
-
-function Choices({
-  body,
-  order,
-  answer,
-  struck,
-  locked,
-  name,
-  onChange,
-  onStrike,
-  labels,
-}: {
-  body: Extract<ItemBody, { type: 'single' | 'multi' }>;
-  order: number[];
-  answer: Answer;
-  struck: number[];
-  locked: boolean;
-  name: string;
-  onChange: (a: Answer) => void;
-  onStrike: (option: number) => void;
-  labels: (typeof LABELS)['ja'];
-}) {
-  const isMulti = body.type === 'multi';
-  const chosen = (oi: number) =>
-    answer.type === 'single'
-      ? answer.choice === oi
-      : answer.type === 'multi' && answer.choices.includes(oi);
-  const toggle = (oi: number) => {
-    if (locked || struck.includes(oi)) return;
-    if (answer.type === 'single') onChange({ type: 'single', choice: oi });
-    if (answer.type === 'multi') {
-      const set = new Set(answer.choices);
-      if (set.has(oi)) set.delete(oi);
-      else set.add(oi);
-      onChange({ type: 'multi', choices: [...set].sort((a, b) => a - b) });
-    }
-  };
-  return (
-    <div className="opts" role={isMulti ? 'group' : 'radiogroup'}>
-      {order.map((oi, pos) => {
-        const off = struck.includes(oi);
-        const c = chosen(oi);
-        const k = KEYS[pos] ?? String(pos + 1);
-        return (
-          <div
-            key={oi}
-            className={`opt sv-opt${c ? ' sel' : ''}${off ? ' struck' : ''}`}
-            onContextMenu={(e) => {
-              if (locked) return;
-              e.preventDefault();
-              onStrike(oi);
-            }}
-          >
-            <label className="sv-opt-main">
-              <input
-                type={isMulti ? 'checkbox' : 'radio'}
-                name={name}
-                checked={c}
-                disabled={locked || off}
-                onChange={() => toggle(oi)}
-              />
-              <span className="k" aria-hidden="true">
-                {k}
-              </span>
-              <span className="t">
-                <Markdown inline>{body.options[oi]!.text}</Markdown>
-              </span>
-            </label>
-            <button
-              type="button"
-              className="sv-strike"
-              aria-pressed={off}
-              aria-label={off ? labels.unstrike(k) : labels.strike(k)}
-              title={off ? labels.unstrike(k) : labels.strike(k)}
-              disabled={locked}
-              onClick={() => onStrike(oi)}
-            >
-              <s aria-hidden="true">ab</s>
-            </button>
-          </div>
-        );
-      })}
     </div>
   );
 }

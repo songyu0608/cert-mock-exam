@@ -5,21 +5,8 @@ import { DomainTable } from '../components/DomainTable.tsx';
 import { VendorBadge } from '../components/VendorBadge.tsx';
 import { inHiddenSet, itemCount, type Exam } from '../data/schema.ts';
 import { flattenQuestion } from '../lib/items.ts';
-import { shuffle } from '../lib/scoring.ts';
-import {
-  canMix,
-  createSession,
-  minutesLabel,
-  mockMinutes,
-  pickMixedMock,
-  pickMockQuestions,
-  pickScenarioMock,
-  pickSetMock,
-  scenarioPer,
-  sessionLabel,
-  type Mode,
-  type Session,
-} from '../lib/session.ts';
+import { prepareSession, type SessionSelection } from '../lib/prepareSession.ts';
+import { canMix, minutesLabel, mockMinutes, scenarioPer, sessionLabel } from '../lib/session.ts';
 import {
   clearActive,
   loadActive,
@@ -130,59 +117,13 @@ export function ExamHome({ exam }: { exam: Exam }) {
     return ` · ${n}문항 · ${minutesLabel(mockMinutes(exam, n))}`;
   };
 
-  const launch = (s: Session) => {
-    if (!s.itemKeys.length) return;
-    saveActive(s);
+  const start = (selection: SessionSelection) => {
+    if (!data) return;
+    const pool = selection.mode === 'practice' ? practicePool : data.questions;
+    const session = prepareSession(exam, pool, selection);
+    if (!session.itemKeys.length) return;
+    saveActive(session);
     navigate(paths.play(exam.id));
-  };
-
-  // 무작위 조합: 시나리오마다 시나리오별 세트 하나를 골라 섞는다.
-  const startMix = () => {
-    if (!data) return;
-    const picked = pickMixedMock(exam, data.questions);
-    const label = `무작위 조합 · ${picked.sets.map((x) => x.name).join(', ')}`;
-    const n = picked.questions.flatMap(flattenQuestion).length;
-    launch(createSession(exam, picked.questions, 'mock', { minutes: mockMinutes(exam, n), label }));
-  };
-
-  const start = (mode: Mode, setId?: string) => {
-    if (!data) return;
-    let s;
-    if (mode === 'mock' && scenarioExam) {
-      const picked = pickScenarioMock(exam, data.questions, setId);
-      const set = exam.sets.find((x) => x.id === setId);
-      const label = [set?.name, `시나리오 ${picked.scenarios.join('·')}`]
-        .filter(Boolean)
-        .join(' · ');
-      // 시나리오를 적게 고정한 회차는 문항 수에 비례해 시간을 줄인다.
-      const n = picked.questions.flatMap(flattenQuestion).length;
-      s = createSession(exam, picked.questions, 'mock', { minutes: mockMinutes(exam, n), label });
-    } else if (mode === 'mock' && setId !== undefined) {
-      const picked = pickSetMock(exam, data.questions, setId);
-      const n = picked.flatMap(flattenQuestion).length;
-      const label = exam.sets.find((x) => x.id === setId)?.name;
-      s = createSession(exam, picked, 'mock', { minutes: mockMinutes(exam, n), label });
-    } else if (mode === 'mock') {
-      const picked = pickMockQuestions(exam, data.questions, mockN);
-      s = createSession(exam, picked, 'mock', { minutes: mockMinutes(exam, mockN) });
-    } else if (mode === 'practice') {
-      const pool = shuffle(practicePool);
-      const picked = [];
-      let n = 0;
-      for (const q of pool) {
-        if (practiceN !== 'all' && n >= practiceN) break;
-        picked.push(q);
-        n += itemCount(q);
-      }
-      s = createSession(exam, picked, 'practice');
-    } else {
-      const set = new Set(wrong);
-      const picked = shuffle(
-        data.questions.filter((q) => flattenQuestion(q).some((i) => set.has(i.key))),
-      );
-      s = createSession(exam, picked, 'review', { onlyKeys: set });
-    }
-    launch(s);
   };
 
   const practiceAvailable = practicePool.reduce((n, q) => n + itemCount(q), 0);
@@ -292,7 +233,7 @@ export function ExamHome({ exam }: { exam: Exam }) {
                       type="button"
                       className="btn primary"
                       disabled={!data || blocked}
-                      onClick={startMix}
+                      onClick={() => start({ mode: 'mix' })}
                     >
                       무작위 조합 시작
                     </button>
@@ -308,7 +249,7 @@ export function ExamHome({ exam }: { exam: Exam }) {
                       type="button"
                       className="btn primary"
                       disabled={!data || blocked}
-                      onClick={() => start('mock', st.id)}
+                      onClick={() => start({ mode: 'mock', count: mockN, setId: st.id })}
                     >
                       {st.name} 시작
                     </button>
@@ -350,7 +291,7 @@ export function ExamHome({ exam }: { exam: Exam }) {
                 type="button"
                 className="btn primary"
                 disabled={!data || blocked}
-                onClick={() => start('mock')}
+                onClick={() => start({ mode: 'mock', count: mockN })}
               >
                 시작
               </button>
@@ -425,7 +366,7 @@ export function ExamHome({ exam }: { exam: Exam }) {
               type="button"
               className="btn primary"
               disabled={!data || blocked || practiceAvailable === 0}
-              onClick={() => start('practice')}
+              onClick={() => start({ mode: 'practice', count: practiceN })}
             >
               시작
             </button>
@@ -443,7 +384,7 @@ export function ExamHome({ exam }: { exam: Exam }) {
               type="button"
               className="btn primary"
               disabled={!data || blocked || wrong.length === 0}
-              onClick={() => start('review')}
+              onClick={() => start({ mode: 'review', wrongKeys: wrong })}
             >
               시작
             </button>

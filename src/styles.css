@@ -1572,9 +1572,6 @@ details.callout[open] > summary.callout-title {
   color: var(--warn);
   font-weight: 600;
 }
-.sv-flag[aria-pressed='true'] svg path {
-  fill: currentColor;
-}
 /* 일시정지: 플래그 왼쪽 버튼. 멈춘 동안은 강조색으로 바뀌고 아이콘이 재생(▶)이 된다. */
 .sv-pause:hover {
   border-color: var(--accent);
@@ -1589,6 +1586,7 @@ details.callout[open] > summary.callout-title {
   color: var(--accent);
   font-weight: 600;
 }
+.sv-flag[aria-pressed='true'] svg path,
 .sv-pause[aria-pressed='true'] svg path {
   fill: currentColor;
 }
