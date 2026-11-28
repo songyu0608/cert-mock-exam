@@ -353,21 +353,32 @@ for (const exam of [
     await modeCard(page, '실전 모의고사')
       .getByRole('button', { name: exam.button, exact: true })
       .click();
-    await expect(page.getByRole('timer')).toBeVisible();
-    await page.clock.fastForward((exam.minutes - 1) * 60_000);
-    await expect(page.getByRole('timer')).toBeVisible();
-    await page.clock.fastForward(61_000);
+    const timer = page.getByRole('timer');
+    await expect(timer).toBeVisible();
+    const startedAt = await page.evaluate((id) => {
+      return JSON.parse(localStorage.getItem(`cme:v1:active:${id}`)!).startedAt as number;
+    }, exam.id);
+    const deadline = startedAt + exam.minutes * 60_000;
+    const savedState = () =>
+      page.evaluate(
+        (id) => ({
+          active: JSON.parse(localStorage.getItem(`cme:v1:active:${id}`) ?? 'null') !== null,
+          attempts: JSON.parse(localStorage.getItem(`cme:v1:attempts:${id}`) ?? '[]').length,
+        }),
+        exam.id,
+      );
+
+    await page.clock.pauseAt(new Date(deadline - 1));
+    await expect(timer).toHaveText('00:01');
+    await expect(page).toHaveURL(new RegExp(`/exam/${exam.id}/play$`));
+    expect(await savedState()).toEqual({ active: true, attempts: 0 });
+
+    // 남은 시간을 다시 계산하는 다음 1초 타이머가 마감 시각을 지나게 한다.
+    await page.clock.runFor(1000);
     await expect(page).toHaveURL(/\/result\//);
     await page.reload();
     await expect(page.getByText(/시간 종료로 자동 제출/)).toBeVisible();
-    const stored = await page.evaluate(
-      (id) => ({
-        active: JSON.parse(localStorage.getItem(`cme:v1:active:${id}`) ?? 'null'),
-        attempts: JSON.parse(localStorage.getItem(`cme:v1:attempts:${id}`) ?? '[]').length,
-      }),
-      exam.id,
-    );
-    expect(stored).toEqual({ active: null, attempts: 1 });
+    expect(await savedState()).toEqual({ active: false, attempts: 1 });
   });
 }
 
