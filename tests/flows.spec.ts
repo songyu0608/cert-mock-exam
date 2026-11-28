@@ -343,6 +343,34 @@ test('나가기 후 시험 홈에서 이어 풀기와 버리기', async ({ page 
   await expect(modeCard(page, '실전 모의고사').getByRole('button', { name: '시작' })).toBeEnabled();
 });
 
+for (const exam of [
+  { id: 'sample-all-types', button: '시작', minutes: 10 },
+  { id: 'anthropic-ccar-f', button: 'S1 · A 시작', minutes: 30 },
+]) {
+  test(`실전 시간 만료: ${exam.id} 세션을 자동 제출하고 결과를 저장한다`, async ({ page }) => {
+    await page.clock.install();
+    await page.goto(`/exam/${exam.id}`);
+    await modeCard(page, '실전 모의고사')
+      .getByRole('button', { name: exam.button, exact: true })
+      .click();
+    await expect(page.getByRole('timer')).toBeVisible();
+    await page.clock.fastForward((exam.minutes - 1) * 60_000);
+    await expect(page.getByRole('timer')).toBeVisible();
+    await page.clock.fastForward(61_000);
+    await expect(page).toHaveURL(/\/result\//);
+    await page.reload();
+    await expect(page.getByText(/시간 종료로 자동 제출/)).toBeVisible();
+    const stored = await page.evaluate(
+      (id) => ({
+        active: JSON.parse(localStorage.getItem(`cme:v1:active:${id}`) ?? 'null'),
+        attempts: JSON.parse(localStorage.getItem(`cme:v1:attempts:${id}`) ?? '[]').length,
+      }),
+      exam.id,
+    );
+    expect(stored).toEqual({ active: null, attempts: 1 });
+  });
+}
+
 test('AIB-C01 실전은 문항 수를 고르고 시간이 비례한다', async ({ page }) => {
   await openExam(page, AIB_KO);
   const card = modeCard(page, '실전 모의고사');
