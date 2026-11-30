@@ -30,6 +30,28 @@ test('홈을 제외한 각 탭에서 집 아이콘으로 시험 목록에 돌아
   }
 });
 
+test('입문 교재에서 같은 절의 일본어 원고와 이론으로 이동한다', async ({ page }) => {
+  await page.goto('/notes');
+  await page
+    .getByRole('navigation', { name: '화면' })
+    .getByRole('link', { name: '입문 교재' })
+    .click();
+  await expect(page.getByRole('heading', { name: '입문 교재', exact: true })).toBeVisible();
+  await page.getByRole('link', { name: '02단원 한국어' }).click();
+  await page.getByRole('link', { name: '02.05 조회 전 판단' }).click();
+  await page.locator('#s3').getByRole('link', { name: '日本語でこの節を読む' }).click();
+  await expect(page).toHaveURL(/\/course\/02\/ja#s3$/);
+  await expect(page.locator('#s3 h2')).toBeInViewport();
+  await page.reload();
+  await expect(page.locator('#s3 h2')).toBeInViewport();
+  await page
+    .locator('#s3')
+    .getByRole('link', { name: /タスク1.1/ })
+    .click();
+  await expect(page).toHaveURL(/\/theory\/anthropic-ccar-f\/ja\//);
+  await expect(page.getByRole('heading', { name: /自律的なタスク実行/ }).first()).toBeVisible();
+});
+
 test('시험 목록에 AWS 시험이 모두 보이고, 주소로 바로 들어가도 열린다', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('link', { name: /AIB-C01/ })).toHaveCount(2);

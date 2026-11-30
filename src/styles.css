@@ -2032,3 +2032,41 @@ details.callout[open] > summary.callout-title {
     display: none;
   }
 }
+
+/* 입문 교재 목록과 한일 원고 읽기 */
+.course-chapter {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--sheet);
+}
+.course-chapter h3 {
+  margin: 0;
+}
+.course-chapter p {
+  margin: 4px 0 12px;
+  color: var(--muted);
+}
+.course-reader {
+  min-width: 0;
+  line-height: 1.8;
+}
+.course-reader > div + div {
+  margin-top: 2.5rem;
+  scroll-margin-top: 1rem;
+}
+.course-reader pre {
+  white-space: pre;
+}
+@media (max-width: 600px) {
+  .tabs {
+    flex-wrap: wrap;
+  }
+  .tabs a {
+    padding-inline: 9px;
+  }
+  .course-reader table {
+    display: block;
+    overflow-x: auto;
+  }
+}

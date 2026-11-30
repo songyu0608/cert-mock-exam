@@ -1,0 +1,136 @@
+import { useEffect } from 'react';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
+import { HomeLink } from '../components/HomeLink.tsx';
+import { TopTabs } from '../components/TopTabs.tsx';
+import { onLinkClick, paths } from '../router.ts';
+
+type Language = 'ko' | 'ja';
+
+// 완성된 단원만 공개한다. 한국어·일본어 원고는 저장소 문서와 같은 파일을 읽는다.
+const manuscripts = import.meta.glob<string>('../../docs/ccar-f-course/{01,02}-{ko,ja}.md', {
+  eager: true,
+  query: '?raw',
+  import: 'default',
+});
+function manuscript(chapter: string, lang: Language) {
+  return manuscripts[`../../docs/ccar-f-course/${chapter}-${lang}.md`];
+}
+const chapters = Object.keys(manuscripts)
+  .filter((path) => path.endsWith('-ko.md'))
+  .map((path) => path.split('/').at(-1)!.split('-')[0]!)
+  .sort();
+function title(raw: string) {
+  return raw.split('\n', 1)[0]!.replace(/^# /, '').trim();
+}
+
+function readerLink(href: string) {
+  if (href === 'README.md') return paths.course();
+  const chapter = /^(\d+)-(ko|ja)\.md(#.*)?$/.exec(href);
+  if (chapter) return paths.chapter(chapter[1]!, chapter[2] as Language) + (chapter[3] ?? '');
+  const theory = /^\.\.\/\.\.\/exams\/anthropic-ccar-f\/theory\/(ko|ja)\/.+\/([^/]+)\.md$/.exec(
+    href,
+  );
+  if (theory) return paths.theory('anthropic-ccar-f', theory[1], decodeURIComponent(theory[2]!));
+  if (href === '../../exams/anthropic-ccar-f/guides/official-guide.html')
+    return paths.guide('anthropic-ccar-f', 'official-guide');
+  return href;
+}
+
+export default function CoursePage({
+  chapter,
+  lang = 'ko',
+}: {
+  chapter?: string;
+  lang?: Language;
+}) {
+  const raw = chapter ? manuscript(chapter, lang) : undefined;
+  useEffect(() => {
+    document.title = `${raw ? title(raw) : '입문 교재'} · 자격증 모의고사`;
+    if (raw && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }, [raw]);
+  return (
+    <main className="wrap stack">
+      <header className="row">
+        <HomeLink />
+        {chapter ? (
+          <a href={paths.course()} onClick={onLinkClick}>
+            입문 교재 목차
+          </a>
+        ) : (
+          <h1>입문 교재</h1>
+        )}
+      </header>
+      <TopTabs current="course" />
+      {!chapter ? (
+        <section className="stack">
+          <h2>
+            처음 배우는 CCAR-F · <span lang="ja">はじめて学ぶCCAR-F</span>
+          </h2>
+          {chapters.map((id) => (
+            <section key={id} className="course-chapter">
+              <h3>{title(manuscript(id, 'ko')!)}</h3>
+              <p lang="ja">{title(manuscript(id, 'ja')!).replace(/^\d+\. /, '')}</p>
+              <div className="row">
+                <a
+                  className="btn sm"
+                  href={paths.chapter(id, 'ko')}
+                  onClick={onLinkClick}
+                  aria-label={`${id}단원 한국어`}
+                >
+                  한국어
+                </a>
+                <a
+                  className="btn sm"
+                  href={paths.chapter(id, 'ja')}
+                  onClick={onLinkClick}
+                  lang="ja"
+                  aria-label={`第${id}章 日本語`}
+                >
+                  日本語
+                </a>
+              </div>
+            </section>
+          ))}
+        </section>
+      ) : raw ? (
+        <article className="theory-note course-reader" lang={lang}>
+          {raw.split(/(?=^<a id=")/m).map((part) => {
+            const marker = /^<a id="([\w-]+)"><\/a>\s*/.exec(part);
+            return (
+              <div id={marker?.[1]} key={marker?.[1] ?? 'intro'}>
+                <ReactMarkdown
+                  remarkPlugins={[remarkGfm]}
+                  components={{
+                    a: ({ href = '', children }) => {
+                      const url = readerLink(href);
+                      return (
+                        <a href={url} onClick={url.startsWith('/') ? onLinkClick : undefined}>
+                          {children}
+                        </a>
+                      );
+                    },
+                  }}
+                >
+                  {part.slice(marker?.[0].length ?? 0)}
+                </ReactMarkdown>
+              </div>
+            );
+          })}
+          <nav className="note-pagination" aria-label={lang === 'ja' ? '章の移動' : '단원 이동'}>
+            {chapters.map(
+              (id) =>
+                id !== chapter && (
+                  <a key={id} href={paths.chapter(id, lang)} onClick={onLinkClick}>
+                    {title(manuscript(id, lang)!)}
+                  </a>
+                ),
+            )}
+          </nav>
+        </article>
+      ) : (
+        <h1>단원을 찾을 수 없습니다</h1>
+      )}
+    </main>
+  );
+}
