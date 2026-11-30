@@ -1,5 +1,25 @@
 import { defineConfig, type Plugin } from 'vitest/config';
 import react from '@vitejs/plugin-react';
+import { readFile } from 'node:fs/promises';
+import { basename } from 'node:path';
+
+// 파일의 실제 치수를 이미지가 로드되기 전에도 사용할 수 있도록 URL과 함께 내보낸다.
+function courseFigures(): Plugin {
+  return {
+    name: 'course-figures',
+    enforce: 'pre',
+    async load(id) {
+      const [file, query] = id.split('?');
+      if (!file?.endsWith('.svg') || !new URLSearchParams(query).has('course-figure')) return;
+      this.addWatchFile(file);
+      const svg = await readFile(file, 'utf8');
+      const size = /<svg\b[^>]*\bviewBox="0 0 (\d+) (\d+)"/.exec(svg);
+      if (!size) this.error(`교재 삽화의 viewBox를 확인하세요: ${file}`);
+      const asset = JSON.stringify(`./${basename(file)}?url&no-inline`);
+      return `import src from ${asset}; export default { src, width: ${Number(size[1])}, height: ${Number(size[2])} };`;
+    },
+  };
+}
 
 // e2e 견본 시험의 가이드 HTML(?url 자산)은 코드에서 빠져도 파일은 내보내진다. 일반 빌드에서는 지운다.
 function dropFixtureAssets(mode: string): Plugin {
@@ -18,7 +38,7 @@ function dropFixtureAssets(mode: string): Plugin {
 }
 
 export default defineConfig(({ mode }) => ({
-  plugins: [react(), dropFixtureAssets(mode)],
+  plugins: [react(), courseFigures(), dropFixtureAssets(mode)],
   // react-dom, 마크다운, zod(형식 검사)를 합친 기본 번들이 500kB를 조금 넘는다(gzip 약 160kB).
   build: {
     chunkSizeWarningLimit: 600,

@@ -1,4 +1,5 @@
-import { useEffect } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { HomeLink } from '../components/HomeLink.tsx';
@@ -16,11 +17,52 @@ const manuscripts = import.meta.glob<string>(
     import: 'default',
   },
 );
-const figureUrls = import.meta.glob<string>('../../docs/ccar-f-course/figures/*.svg', {
+type Figure = { src: string; width: number; height: number };
+const figures = import.meta.glob<Figure>('../../docs/ccar-f-course/figures/*.svg', {
   eager: true,
-  query: '?url&no-inline',
+  query: '?course-figure',
   import: 'default',
 });
+
+function CourseFigure({ figure, alt, lang }: { figure: Figure; alt: string; lang: Language }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    if (open) dialog.current?.showModal();
+  }, [open]);
+  const label = lang === 'ja' ? '原寸で見る' : '원본 크기로 보기';
+  return (
+    <>
+      <button
+        className="course-figure-open"
+        type="button"
+        aria-haspopup="dialog"
+        onClick={() => setOpen(true)}
+      >
+        <img {...figure} alt={alt} />
+        <span>{label}</span>
+      </button>
+      {open &&
+        createPortal(
+          <dialog
+            ref={dialog}
+            className="course-figure-dialog"
+            lang={lang}
+            aria-label={label}
+            onClose={() => setOpen(false)}
+          >
+            <form method="dialog">
+              <button className="btn sm">{lang === 'ja' ? '閉じる' : '닫기'}</button>
+            </form>
+            <div className="course-figure-scroll" tabIndex={0}>
+              <img {...figure} alt={alt} />
+            </div>
+          </dialog>,
+          document.body,
+        )}
+    </>
+  );
+}
 
 function manuscript(chapter: string, lang: Language) {
   return manuscripts[`../../docs/ccar-f-course/${chapter}-${lang}.md`];
@@ -112,11 +154,15 @@ export default function CoursePage({
                   remarkPlugins={[remarkGfm]}
                   components={{
                     img: ({ src, alt }) => {
-                      const url =
+                      const figure =
                         typeof src === 'string'
-                          ? figureUrls[`../../docs/ccar-f-course/${src}`]
+                          ? figures[`../../docs/ccar-f-course/${src}`]
                           : undefined;
-                      return <img src={url ?? src} alt={alt} />;
+                      return figure ? (
+                        <CourseFigure figure={figure} alt={alt ?? ''} lang={lang} />
+                      ) : (
+                        <img src={src} alt={alt} />
+                      );
                     },
                     a: ({ href = '', children }) => {
                       const url = readerLink(href);

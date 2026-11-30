@@ -18,7 +18,7 @@
     <path d="M285 363h48m-7-5 7 5-7 5" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="353" y="371" font-size="23" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">delivered</text>
     <text x="46" y="420" font-size="22" font-weight="600" fill="#152f39" text-anchor="start">조회가 끝난 뒤 배송 상태의 표기를 통일</text>
-    <text x="46" y="447" font-size="17" font-weight="600" fill="#415b60" text-anchor="start">두 시스템 모두 ‘배달 완료’라는 뜻</text>
+    <text x="46" y="447" font-size="17" font-weight="600" fill="#415b60" text-anchor="start">두 시스템 모두 ‘배송 완료’라는 뜻</text>
     <text x="31" y="507" font-size="18" font-weight="600" fill="#415b60" text-anchor="start">검사 시점은 막을 행동과 정리할 결과에 맞춰 정합니다.</text>
   </g>
 </svg>

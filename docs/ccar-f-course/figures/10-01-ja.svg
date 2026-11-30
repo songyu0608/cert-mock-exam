@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="547" viewBox="0 0 600 547" role="img" lang="ja" aria-labelledby="title desc">
   <title id="title">フォークにはどこまで引き継がれる？</title>
-  <desc id="desc">資料Aを読んだ直後のフォークにはAが含まれる。親が分岐後に取得したBは別途渡す。通常の新規呼び出しでは必要なA・Bを明示して渡す。</desc>
+  <desc id="desc">返品期限を確認した直後にフォークすると、その記録が引き継がれる。親が後から見つけた梱包案内は別途渡す必要がある。新しい会話で始める担当には、必要な資料を最初から渡す。</desc>
   <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
     <rect x="0" y="0" width="600" height="547" rx="0" fill="#f8f7f1" stroke="none"/>
     <rect x="0" y="0" width="8" height="547" rx="0" fill="#325a93" stroke="none"/>
     <text x="28" y="35" font-size="17" font-weight="700" fill="#325a93" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   10.01</text>
     <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">フォークにはどこまで引き継がれる？</text>
     <rect x="92" y="118" width="416" height="60" rx="10" fill="#e4edf8" stroke="none"/>
-    <text x="300" y="156" font-size="22" font-weight="650" fill="#325a93" text-anchor="middle">親が資料Aで返品期限を確認</text>
+    <text x="300" y="156" font-size="22" font-weight="650" fill="#325a93" text-anchor="middle">親が返品期限を確認</text>
     <path d="M300 178v13M161 206v-15H439v15" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="28" y="206" width="262" height="117" rx="10" fill="#e4edf8" stroke="none"/>
     <text x="44" y="235" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">親セッション</text>
-    <text x="44" y="272" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">Aを読んだ後で</text>
-    <text x="44" y="302" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">資料Bも取得</text>
+    <text x="44" y="272" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">分岐した後で</text>
+    <text x="44" y="302" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">梱包案内も取得</text>
     <rect x="310" y="206" width="262" height="117" rx="10" fill="#dfefe5" stroke="none"/>
     <text x="326" y="235" font-size="17" font-weight="700" fill="#07665c" text-anchor="start">この時点のフォーク</text>
-    <text x="326" y="272" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">分岐前のAはある</text>
-    <text x="326" y="302" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">分岐後のBは別途渡す</text>
+    <text x="326" y="272" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">返品期限は見える</text>
+    <text x="326" y="302" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">梱包案内は別途渡す</text>
     <text x="30" y="367" font-size="22" font-weight="600" fill="#152f39" text-anchor="start">別の会話として新しい担当を呼んだら？</text>
     <rect x="28" y="395" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
     <text x="46" y="424" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">通常の新規呼び出し</text>
-    <text x="46" y="455" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">必要なAとBを今回の依頼に含めて渡す</text>
+    <text x="46" y="455" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">期限と梱包案内が両方必要なら、両方渡す</text>
   </g>
 </svg>

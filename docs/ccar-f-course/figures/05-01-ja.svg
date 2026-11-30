@@ -9,7 +9,7 @@
     <rect x="28" y="116" width="262" height="316" rx="10" fill="#dfefe5" stroke="none"/>
     <path d="M99 241v-78h120v78m-120-43h120m-120 35h120" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="159" y="181" font-size="23" font-weight="700" fill="#07665c" text-anchor="middle" font-family="Consolas, monospace">0</text>
-    <text x="159" y="287" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">照会成功・0件</text>
+    <text x="159" y="287" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">正常終了・0件</text>
     <text x="159" y="340" font-size="21" font-weight="600" fill="#152f39" text-anchor="middle">今回の条件に合う</text>
     <text x="159" y="372" font-size="22" font-weight="700" fill="#152f39" text-anchor="middle">注文はなかった</text>
     <rect x="310" y="116" width="262" height="316" rx="10" fill="#fae6d7" stroke="none"/>

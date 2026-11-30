@@ -5,7 +5,7 @@
     <rect x="0" y="0" width="600" height="558" rx="0" fill="#f8f7f1" stroke="none"/>
     <rect x="0" y="0" width="8" height="558" rx="0" fill="#07665c" stroke="none"/>
     <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   03.02</text>
-    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">モデルが止まったらアプリはどうする？</text>
+    <text x="28" y="81" font-size="29" font-weight="750" fill="#152f39" text-anchor="start">モデルが止まったらアプリはどうする？</text>
     <rect x="80" y="120" width="440" height="63" rx="10" fill="#e4edf8" stroke="none"/>
     <text x="300" y="160" font-size="23" font-weight="650" fill="#325a93" text-anchor="middle">モデルの応答で stop_reason を確認</text>
     <path d="M300 183v13M161 211v-15H439v15" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
