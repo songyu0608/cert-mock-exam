@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="482" viewBox="0 0 600 482" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">再試行を止めた時点で分かることは？</title>
+  <desc id="desc">注文B-207は確認済み。規定照会が2回タイムアウトしたので返品の可否は未確認として引き継ぐ。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="482" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="482" rx="0" fill="#a54624" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#a54624" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   03.03</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">再試行を止めた時点で分かることは？</text>
+    <rect x="28" y="115" width="544" height="65" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="46" y="154" font-size="21" font-weight="700" fill="#07665c" text-anchor="start">注文照会</text>
+    <text x="230" y="154" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">B-207・通常商品、5日前に配達</text>
+    <path d="M55 180v14" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="194" width="544" height="65" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="46" y="233" font-size="21" font-weight="700" fill="#325a93" text-anchor="start">規定照会 1回目</text>
+    <text x="230" y="233" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">タイムアウト → 再照会</text>
+    <path d="M55 259v14" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="273" width="544" height="65" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="46" y="312" font-size="21" font-weight="700" fill="#a54624" text-anchor="start">規定照会 2回目</text>
+    <text x="230" y="312" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">タイムアウト → 設定した回数の上限</text>
+    <rect x="28" y="378" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
+    <text x="46" y="407" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">引き継ぐ状態</text>
+    <text x="46" y="438" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">注文は確認済み  /  返品の可否は未確認</text>
+  </g>
+</svg>

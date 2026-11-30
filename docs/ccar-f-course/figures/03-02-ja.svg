@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="558" viewBox="0 0 600 558" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">モデルが止まったらアプリはどうする？</title>
+  <desc id="desc">アプリはstop_reasonを読む。tool_useなら実行結果を渡してモデルを再度呼び出し、end_turnなら今回のターンを終える。max_tokensなら回答が完結したかを確かめる。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="558" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="558" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   03.02</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">モデルが止まったらアプリはどうする？</text>
+    <rect x="80" y="120" width="440" height="63" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="300" y="160" font-size="23" font-weight="650" fill="#325a93" text-anchor="middle">モデルの応答で stop_reason を確認</text>
+    <path d="M300 183v13M161 211v-15H439v15" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="212" width="262" height="117" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="44" y="241" font-size="17" font-weight="700" fill="#07665c" text-anchor="start">tool_use</text>
+    <text x="44" y="278" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">ツール呼び出しの依頼</text>
+    <text x="44" y="308" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">アプリがツールを実行</text>
+    <rect x="310" y="212" width="262" height="117" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="326" y="241" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">end_turn</text>
+    <text x="326" y="278" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">モデルのターン終了</text>
+    <text x="326" y="308" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">回答またはお客様に質問</text>
+    <path d="M157 329V357m-5 -6 5 6 5-6" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="359" width="262" height="70" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="159" y="387" font-size="20" font-weight="700" fill="#07665c" text-anchor="middle" font-family="Consolas, monospace">tool_result</text>
+    <text x="159" y="415" font-size="19" font-weight="650" fill="#07665c" text-anchor="middle">結果を添えて再び呼び出す</text>
+    <path d="M28 390H17V152H78m-7-5 7 5-7 5" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="457" width="544" height="76" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="45" y="486" font-size="19" font-weight="700" fill="#a54624" text-anchor="start" font-family="Consolas, monospace">max_tokens</text>
+    <text x="45" y="517" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">出力上限に到達 → 回答が完結したか確認</text>
+  </g>
+</svg>

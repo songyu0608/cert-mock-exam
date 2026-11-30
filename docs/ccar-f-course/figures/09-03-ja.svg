@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="503" viewBox="0 0 600 503" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">二つの店舗の答えはどこに集まる？</title>
+  <desc id="desc">コーディネーターが東店と西店の担当に通常商品の期限と返送料を依頼し、各店の値と条項を受け取って回答をまとめる。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="503" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="503" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   09.03</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">二つの店舗の答えはどこに集まる？</text>
+    <rect x="96" y="113" width="408" height="65" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="300" y="153" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">コーディネーター・元の問いを保持</text>
+    <path d="M300 178v13M161 206v-15H439v15" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="209" width="262" height="115" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="44" y="238" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">東店の担当</text>
+    <text x="44" y="275" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">通常商品の申込期限</text>
+    <text x="44" y="305" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">返送料と根拠条項</text>
+    <rect x="310" y="209" width="262" height="115" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="326" y="238" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">西店の担当</text>
+    <text x="326" y="275" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">通常商品の申込期限</text>
+    <text x="326" y="305" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">返送料と根拠条項</text>
+    <path d="M161 324v12H439v-12" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M300 336V373m-5 -6 5 6 5-6" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="389" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
+    <text x="46" y="418" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">コーディネーターが両方の報告を受けたら</text>
+    <text x="46" y="449" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">元の問いに沿って店舗ごとの条件を照合</text>
+  </g>
+</svg>

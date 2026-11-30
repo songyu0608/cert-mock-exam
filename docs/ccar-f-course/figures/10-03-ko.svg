@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="492" viewBox="0 0 600 492" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">‘14일’의 근거는 어디까지일까?</title>
+  <desc id="desc">일본몰 안내 A 2절은 미개봉품의 구매 후 14일 이내 신청만 뒷받침한다. 반송료 페이지 B는 조회에 실패해 부담 주체는 미확인이다.</desc>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="492" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="492" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   10.03</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">‘14일’의 근거는 어디까지일까?</text>
+    <rect x="28" y="119" width="262" height="116" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="44" y="148" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">자료 A · 일본몰 안내 2절</text>
+    <text x="44" y="185" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">미개봉품은 구매 후</text>
+    <text x="44" y="215" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">14일 이내 신청 가능</text>
+    <rect x="310" y="119" width="262" height="116" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="326" y="148" font-size="17" font-weight="700" fill="#a54624" text-anchor="start">자료 B · 반송료 안내</text>
+    <text x="326" y="185" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">재시도 후에도</text>
+    <text x="326" y="215" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">페이지 시간 초과</text>
+    <path d="M159 235V268m-5 -6 5 6 5-6" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M441 235V268m-5 -6 5 6 5-6" fill="none" stroke="#a54624" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="272" width="262" height="72" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="159" y="316" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">신청 기한 확인</text>
+    <rect x="310" y="272" width="262" height="72" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="441" y="316" font-size="21" font-weight="700" fill="#a54624" text-anchor="middle">비용 부담자 미확인</text>
+    <rect x="28" y="379" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
+    <text x="46" y="408" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">답변 담당자에게 보낼 내용</text>
+    <text x="46" y="439" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">기한에는 출처를, 비용에는 미확인 사유를</text>
+  </g>
+</svg>

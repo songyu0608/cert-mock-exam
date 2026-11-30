@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="554" viewBox="0 0 600 554" role="img" lang="ja" aria-labelledby="title desc">
+<title id="title">返金の応答が途切れたら？</title>
+<desc id="desc">要求が届かなくても、登録後に応答が失われてもアプリからはタイムアウトに見えます。RF-31の処理記録を確認します。</desc>
+<rect x="0" y="0" width="600" height="554" rx="10" fill="#f8f7f1" stroke="none"/>
+<rect x="0" y="0" width="8" height="554" rx="0" fill="#a54624" stroke="none"/>
+<text x="28" y="35" font-family="Consolas, monospace" font-size="17" font-weight="700" fill="#a54624" text-anchor="start">CCAR-F   /   05.04</text>
+<text x="28" y="80" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="32" font-weight="750" fill="#152f39" text-anchor="start">返金の応答が途切れたら？</text>
+<rect x="28" y="112" width="544" height="66" rx="10" fill="#fffefa" stroke="#ccd5cf"/>
+<g transform="translate(46,133)" stroke="#152f39" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M4 2h16v20l-4-2-4 2-4-2-4 2ZM8 8h8m-8 5h6"/>
+</g>
+<text x="83" y="153" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="22" font-weight="650" fill="#152f39" text-anchor="start">アプリが3,000円の返金要求RF-31を送信</text>
+<path d="M300 178v16H160v17m140-17h140v17" fill="none" stroke="#415b60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="28" y="212" width="262" height="112" rx="10" fill="#e4edf8" stroke="none"/>
+<text x="46" y="240" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="16" font-weight="650" fill="#325a93" text-anchor="start">可能性 A</text>
+<text x="46" y="276" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="23" font-weight="700" fill="#152f39" text-anchor="start">要求が届く前に</text>
+<text x="46" y="307" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="23" font-weight="700" fill="#152f39" text-anchor="start">通信が途切れる</text>
+<rect x="310" y="212" width="262" height="112" rx="10" fill="#dfefe5" stroke="none"/>
+<text x="328" y="240" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="16" font-weight="650" fill="#07665c" text-anchor="start">可能性 B</text>
+<text x="328" y="276" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="23" font-weight="700" fill="#152f39" text-anchor="start">返金の登録後に</text>
+<text x="328" y="307" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="23" font-weight="700" fill="#152f39" text-anchor="start">応答が失われる</text>
+<path d="M160 324v16h280v-16m-140 16v17" fill="none" stroke="#415b60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="m294 351 6 7 6-7" fill="none" stroke="#415b60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="28" y="364" width="544" height="61" rx="10" fill="#fae6d7" stroke="none"/>
+<g transform="translate(46,382)" stroke="#a54624" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="12" cy="12" r="10"/>
+<path d="M12 6v7l5 2"/>
+</g>
+<text x="82" y="402" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="21" font-weight="700" fill="#a54624" text-anchor="start">アプリの記録はどちらも「タイムアウト」</text>
+<rect x="28" y="449" width="544" height="83" rx="10" fill="#152f39" stroke="none"/>
+<text x="48" y="477" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="16" font-weight="600" fill="#edc8ae" text-anchor="start">次の対応</text>
+<text x="48" y="511" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">再送する前にRF-31の処理記録を照会</text>
+</svg>

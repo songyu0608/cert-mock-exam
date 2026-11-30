@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="651" viewBox="0 0 600 651" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">도착 예정일 한 칸이 비었다면?</title>
+  <desc id="desc">배송 예정일이 비었을 때 상담 중에는 조회 순서, 도구, 답변 형식, 인계할 근거를 확인하고 개발팀은 재발 방지 테스트를 만든다.</desc>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="651" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="651" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   01.02</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">도착 예정일 한 칸이 비었다면?</text>
+    <rect x="28" y="111" width="544" height="69" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="46" y="140" font-size="17" font-weight="600" fill="#325a93" text-anchor="start">주문 조회 결과</text>
+    <text x="46" y="166" font-size="22" font-weight="600" fill="#152f39" text-anchor="start">배송 상태  배송 중     /     예정일  미정</text>
+    <text x="30" y="219" font-size="21" font-weight="700" fill="#07665c" text-anchor="start">상담 중에 판단할 일</text>
+    <rect x="28" y="234" width="544" height="58" rx="5" fill="#fffefa" stroke="#ccd5cf"/>
+    <text x="44" y="267" font-size="20" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">1</text>
+    <text x="75" y="268" font-size="20" font-weight="700" fill="#152f39" text-anchor="start">실행 순서</text>
+    <text x="215" y="268" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">조회 결과가 돌아온 뒤 답했나?</text>
+    <rect x="28" y="298" width="544" height="58" rx="5" fill="#eff2eb" stroke="#ccd5cf"/>
+    <text x="44" y="331" font-size="20" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">2</text>
+    <text x="75" y="332" font-size="20" font-weight="700" fill="#152f39" text-anchor="start">도구 설계</text>
+    <text x="215" y="332" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">배송 조회와 주소 변경이 구분되나?</text>
+    <rect x="28" y="362" width="544" height="58" rx="5" fill="#fffefa" stroke="#ccd5cf"/>
+    <text x="44" y="395" font-size="20" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">4</text>
+    <text x="75" y="396" font-size="20" font-weight="700" fill="#152f39" text-anchor="start">답변 기준</text>
+    <text x="215" y="396" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">예정일이 없으면 어떻게 안내할까?</text>
+    <rect x="28" y="426" width="544" height="58" rx="5" fill="#eff2eb" stroke="#ccd5cf"/>
+    <text x="44" y="459" font-size="20" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">5</text>
+    <text x="75" y="460" font-size="20" font-weight="700" fill="#152f39" text-anchor="start">근거 보존</text>
+    <text x="215" y="460" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">다음 담당자도 ‘미정’을 볼 수 있나?</text>
+    <text x="30" y="534" font-size="21" font-weight="700" fill="#325a93" text-anchor="start">개발팀이 점검할 일</text>
+    <rect x="28" y="550" width="544" height="76" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="45" y="581" font-size="20" font-weight="600" fill="#325a93" text-anchor="start">3   Claude Code 설정과 워크플로</text>
+    <text x="75" y="611" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">예정일이 빈 주문으로 재발 방지 테스트</text>
+  </g>
+</svg>

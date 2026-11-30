@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="484" viewBox="0 0 600 484" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">空の棚？ それとも閉じた扉？</title>
+  <desc id="desc">正常終了の0件は検索条件に合う注文がなかったという結果。タイムアウトでは応答がなく件数は分からない。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="484" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="484" rx="0" fill="#a54624" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#a54624" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   05.01</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">空の棚？ それとも閉じた扉？</text>
+    <rect x="28" y="116" width="262" height="316" rx="10" fill="#dfefe5" stroke="none"/>
+    <path d="M99 241v-78h120v78m-120-43h120m-120 35h120" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="159" y="181" font-size="23" font-weight="700" fill="#07665c" text-anchor="middle" font-family="Consolas, monospace">0</text>
+    <text x="159" y="287" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">照会成功・0件</text>
+    <text x="159" y="340" font-size="21" font-weight="600" fill="#152f39" text-anchor="middle">今回の条件に合う</text>
+    <text x="159" y="372" font-size="22" font-weight="700" fill="#152f39" text-anchor="middle">注文はなかった</text>
+    <rect x="310" y="116" width="262" height="316" rx="10" fill="#fae6d7" stroke="none"/>
+    <rect x="396" y="153" width="90" height="91" rx="3" fill="#fffefa" stroke="#a54624"/>
+    <path d="M406 240v-78h70v78" fill="none" stroke="#a54624" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="458" y="201" width="8" height="8" rx="4" fill="#a54624" stroke="none"/>
+    <text x="441" y="287" font-size="22" font-weight="700" fill="#a54624" text-anchor="middle">照会がタイムアウト</text>
+    <text x="441" y="340" font-size="21" font-weight="600" fill="#152f39" text-anchor="middle">中を確認できず、</text>
+    <text x="441" y="372" font-size="22" font-weight="700" fill="#152f39" text-anchor="middle">件数は分からない</text>
+    <text x="300" y="462" font-size="18" font-weight="550" fill="#415b60" text-anchor="middle">次の担当には、検索結果と照会失敗を区別して伝えます。</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="535" viewBox="0 0 600 535" role="img" lang="ja" aria-labelledby="title desc">
+<title id="title">14:10は何を確認した時刻？</title>
+<desc id="desc">09:18にお客様が310号室と訂正。14:10の照会で配達完了を確認しましたが、実際の配達時刻は応答にありません。</desc>
+<rect x="0" y="0" width="600" height="535" rx="10" fill="#f8f7f1" stroke="none"/>
+<rect x="0" y="0" width="8" height="535" rx="0" fill="#325a93" stroke="none"/>
+<text x="28" y="35" font-family="Consolas, monospace" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">CCAR-F   /   08.02</text>
+<text x="28" y="80" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="32" font-weight="750" fill="#152f39" text-anchor="start">14:10は何を確認した時刻？</text>
+<text x="28" y="113" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="19" font-weight="500" fill="#415b60" text-anchor="start">注文 K-318  ·  4月12日、日本時間</text>
+<path d="M140 155V308" fill="none" stroke="#ccd5cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="30" y="168" font-family="Consolas, monospace" font-size="23" font-weight="700" fill="#325a93" text-anchor="start">09:18</text>
+<circle cx="140" cy="162" r="18" fill="#e4edf8" stroke="none"/>
+<g transform="translate(128,150)" stroke="#325a93" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M3 3h18v13H9l-6 5Zm4 5h10m-10 4h7"/>
+</g>
+<text x="176" y="162" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="21" font-weight="700" fill="#152f39" text-anchor="start">お客様が住所を訂正</text>
+<text x="176" y="188" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="18" font-weight="450" fill="#415b60" text-anchor="start">「届けてほしいのは310号室です」</text>
+<text x="30" y="238" font-family="Consolas, monospace" font-size="23" font-weight="700" fill="#325a93" text-anchor="start">09:25</text>
+<circle cx="140" cy="232" r="18" fill="#e4edf8" stroke="none"/>
+<g transform="translate(128,220)" stroke="#325a93" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M1 5h13v12H1Zm13 5h5l4 4v3h-9"/>
+<circle cx="6" cy="18" r="2.5"/>
+<circle cx="18" cy="18" r="2.5"/>
+</g>
+<text x="176" y="232" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="21" font-weight="700" fill="#152f39" text-anchor="start">配送会社への照会</text>
+<text x="176" y="258" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="18" font-weight="450" fill="#415b60" text-anchor="start">照会結果は「配達中」</text>
+<text x="30" y="308" font-family="Consolas, monospace" font-size="23" font-weight="700" fill="#325a93" text-anchor="start">14:10</text>
+<circle cx="140" cy="302" r="18" fill="#e4edf8" stroke="none"/>
+<g transform="translate(128,290)" stroke="#325a93" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="m2 7 10-5 10 5-10 5Zm0 0v11l10 5 10-5V7m-10 5v11M7 4.5l10 5"/>
+</g>
+<text x="176" y="302" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="21" font-weight="700" fill="#152f39" text-anchor="start">配送会社に再照会</text>
+<text x="176" y="328" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="18" font-weight="450" fill="#415b60" text-anchor="start">今回の照会結果は「配達完了」</text>
+<rect x="28" y="357" width="544" height="154" rx="10" fill="#fffefa" stroke="#ccd5cf"/>
+<text x="46" y="388" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="19" font-weight="650" fill="#152f39" text-anchor="start">次の担当に残す記録</text>
+<path d="M46 401h507" fill="none" stroke="#ccd5cf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="48" y="435" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">状態の確認時刻</text>
+<text x="551" y="435" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#325a93" text-anchor="end">14:10</text>
+<text x="48" y="480" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">実際の配達時刻</text>
+<text x="551" y="480" font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" font-size="20" font-weight="700" fill="#a54624" text-anchor="end">未確認・応答に記載なし</text>
+</svg>

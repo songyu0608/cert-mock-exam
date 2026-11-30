@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="502" viewBox="0 0 600 502" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">四つの欄のどこに根拠が足りない？</title>
+  <desc id="desc">東店の期限と両店の返送料は確認済み。西店の期限だけを再照会し、第3条の「受取日の翌日から7日以内」を補う。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="502" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="502" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   09.05</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">四つの欄のどこに根拠が足りない？</text>
+    <text x="30" y="119" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">通常商品・お客様都合で返品する場合</text>
+    <text x="270" y="171" font-size="22" font-weight="700" fill="#325a93" text-anchor="middle">東店</text>
+    <text x="471" y="171" font-size="22" font-weight="700" fill="#325a93" text-anchor="middle">西店</text>
+    <text x="31" y="226" font-size="20" font-weight="600" fill="#152f39" text-anchor="start">申込期限</text>
+    <rect x="175" y="186" width="185" height="58" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="267" y="224" font-size="21" font-weight="650" fill="#07665c" text-anchor="middle">14日・第2条</text>
+    <rect x="375" y="186" width="190" height="58" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="470" y="224" font-size="21" font-weight="650" fill="#a54624" text-anchor="middle">根拠が未確認</text>
+    <text x="31" y="294" font-size="20" font-weight="600" fill="#152f39" text-anchor="start">返送料</text>
+    <rect x="175" y="254" width="185" height="58" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="267" y="292" font-size="21" font-weight="650" fill="#07665c" text-anchor="middle">お客様・第4条</text>
+    <rect x="375" y="254" width="190" height="58" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="470" y="292" font-size="21" font-weight="650" fill="#07665c" text-anchor="middle">お客様・第5条</text>
+    <path d="M565 216h15v119h-84m7-5-7 5 7 5" fill="none" stroke="#a54624" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="31" y="350" font-size="20" font-weight="600" fill="#a54624" text-anchor="start">西店の担当に期限と条項だけを再照会</text>
+    <rect x="28" y="392" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
+    <text x="46" y="421" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">西店規定第3条</text>
+    <text x="46" y="452" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">受取日の翌日を1日目として7日以内</text>
+  </g>
+</svg>

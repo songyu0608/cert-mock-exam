@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="547" viewBox="0 0 600 547" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">포크는 어디까지 기억할까?</title>
+  <desc id="desc">자료 A를 읽은 직후 세션을 포크하면 A가 복사된다. 분기 후 부모가 찾은 자료 B는 포크에 자동으로 들어가지 않으며 별도 신규 호출에는 A와 B 모두 명시적으로 전달해야 한다.</desc>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="547" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="547" rx="0" fill="#325a93" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#325a93" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   10.01</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">포크는 어디까지 기억할까?</text>
+    <rect x="92" y="118" width="416" height="60" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="300" y="156" font-size="22" font-weight="650" fill="#325a93" text-anchor="middle">부모가 자료 A의 반품 기한을 읽음</text>
+    <path d="M300 178v13M161 206v-15H439v15" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="206" width="262" height="117" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="44" y="235" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">부모 세션</text>
+    <text x="44" y="272" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">A를 읽은 뒤</text>
+    <text x="44" y="302" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">자료 B도 찾음</text>
+    <rect x="310" y="206" width="262" height="117" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="326" y="235" font-size="17" font-weight="700" fill="#07665c" text-anchor="start">이 시점의 포크</text>
+    <text x="326" y="272" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">분기 전 A는 있음</text>
+    <text x="326" y="302" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">분기 후 B는 전달 필요</text>
+    <text x="30" y="367" font-size="22" font-weight="600" fill="#152f39" text-anchor="start">별도 대화로 새 담당자를 호출한다면?</text>
+    <rect x="28" y="395" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
+    <text x="46" y="424" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">일반 신규 호출</text>
+    <text x="46" y="455" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">필요한 A와 B를 이번 요청에 명시해 전달</text>
+  </g>
+</svg>

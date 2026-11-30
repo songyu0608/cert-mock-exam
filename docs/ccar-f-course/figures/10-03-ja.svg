@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="492" viewBox="0 0 600 492" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">「14日」の根拠から何が言える？</title>
+  <desc id="desc">日本向けストアの資料A第2節は未開封品の申込期限を裏付ける。資料Bは取得できず、返送料の負担者は未確認。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="492" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="492" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   10.03</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">「14日」の根拠から何が言える？</text>
+    <rect x="28" y="119" width="262" height="116" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="44" y="148" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">資料A・日本向け案内 第2節</text>
+    <text x="44" y="185" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">未開封品は購入後</text>
+    <text x="44" y="215" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">14日以内に申込可能</text>
+    <rect x="310" y="119" width="262" height="116" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="326" y="148" font-size="17" font-weight="700" fill="#a54624" text-anchor="start">資料B・返送料の案内</text>
+    <text x="326" y="185" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">再試行しても</text>
+    <text x="326" y="215" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">取得がタイムアウト</text>
+    <path d="M159 235V268m-5 -6 5 6 5-6" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M441 235V268m-5 -6 5 6 5-6" fill="none" stroke="#a54624" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="272" width="262" height="72" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="159" y="316" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">申込期限は確認済み</text>
+    <rect x="310" y="272" width="262" height="72" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="441" y="316" font-size="21" font-weight="700" fill="#a54624" text-anchor="middle">費用の負担者は未確認</text>
+    <rect x="28" y="379" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
+    <text x="46" y="408" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">回答担当への引き継ぎ</text>
+    <text x="46" y="439" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">期限には出典を、費用には未確認の理由を</text>
+  </g>
+</svg>

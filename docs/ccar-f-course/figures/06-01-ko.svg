@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="589" viewBox="0 0 600 589" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">MCP로 주문 기록까지 가는 길</title>
+  <desc id="desc">호스트 앱 안의 모델이 조회를 요청한다. 앱의 MCP 클라이언트는 주문 MCP 서버와 통신하며 서버가 주문 시스템을 조회한다. 배송 기록은 반대 방향으로 돌아온다.</desc>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="589" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="589" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   06.01</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">MCP로 주문 기록까지 가는 길</text>
+    <rect x="28" y="115" width="544" height="166" rx="10" fill="#dfefe5" stroke="#07665c"/>
+    <text x="46" y="145" font-size="18" font-weight="700" fill="#07665c" text-anchor="start">쇼핑 앱 · 호스트</text>
+    <rect x="48" y="172" width="162" height="76" rx="10" fill="#fffefa" stroke="none"/>
+    <text x="129" y="219" font-size="24" font-weight="700" fill="#152f39" text-anchor="middle">모델</text>
+    <rect x="310" y="172" width="240" height="76" rx="10" fill="#fffefa" stroke="none"/>
+    <text x="430" y="219" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">MCP 클라이언트</text>
+    <path d="M214 210h90m-7-5 7 5-7 5" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M411 249V329m-5 -6 5 6 5-6" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="314" font-size="20" font-weight="600" fill="#07665c" text-anchor="start">주문 B-207 조회 요청</text>
+    <rect x="269" y="333" width="283" height="58" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="410" y="370" font-size="22" font-weight="700" fill="#325a93" text-anchor="middle">주문용 MCP 서버</text>
+    <path d="M410 391V434m-5 -6 5 6 5-6" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="269" y="438" width="283" height="58" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="410" y="475" font-size="23" font-weight="700" fill="#325a93" text-anchor="middle">주문 시스템</text>
+    <path d="M505 436v-43m-5 7 5-7 5 7 M505 331v-79m-5 7 5-7 5 7 M305 231h-91m7-5-7 5 7 5" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+    <text x="34" y="419" font-size="17" font-weight="600" fill="#325a93" text-anchor="start">결과 반환</text>
+    <text x="30" y="550" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">‘배송 중’ 기록이 서버와 클라이언트를 거쳐 앱에 도착</text>
+  </g>
+</svg>

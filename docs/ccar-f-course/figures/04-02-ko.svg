@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="492" viewBox="0 0 600 492" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">질문이 바뀌면 도구도 바뀐다</title>
+  <desc id="desc">반품 가능 여부를 조회하면 조건만 돌려주고, 고객이 신청한 뒤 접수할 때만 R-18 기록이 생긴다.</desc>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="492" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="492" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   04.02</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">질문이 바뀌면 도구도 바뀐다</text>
+    <rect x="28" y="118" width="262" height="90" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="43" y="149" font-size="17" font-weight="600" fill="#325a93" text-anchor="start">가능 여부를 질문</text>
+    <text x="43" y="185" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">“반품할 수 있나요?”</text>
+    <path d="M159 210V241m-5 -6 5 6 5-6" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="245" width="262" height="53" rx="10" fill="#fffefa" stroke="#ccd5cf"/>
+    <text x="159" y="278" font-size="17" font-weight="700" fill="#325a93" text-anchor="middle" font-family="Consolas, monospace">check_return_eligibility</text>
+    <path d="M159 299V331m-5 -6 5 6 5-6" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="335" width="262" height="116" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="44" y="381" font-size="23" font-weight="700" fill="#325a93" text-anchor="start">가능 여부와 이유</text>
+    <text x="44" y="419" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">접수 기록 없음</text>
+    <rect x="310" y="118" width="262" height="90" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="325" y="149" font-size="17" font-weight="600" fill="#07665c" text-anchor="start">신청을 요청</text>
+    <text x="325" y="185" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">“반품을 접수해 주세요.”</text>
+    <path d="M441 210V241m-5 -6 5 6 5-6" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="310" y="245" width="262" height="53" rx="10" fill="#fffefa" stroke="#ccd5cf"/>
+    <text x="441" y="278" font-size="17" font-weight="700" fill="#07665c" text-anchor="middle" font-family="Consolas, monospace">create_return_request</text>
+    <path d="M441 299V331m-5 -6 5 6 5-6" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="310" y="335" width="262" height="116" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="326" y="381" font-size="23" font-weight="700" fill="#07665c" text-anchor="start">접수 번호 R-18</text>
+    <text x="326" y="419" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">신청 1건 등록</text>
+  </g>
+</svg>

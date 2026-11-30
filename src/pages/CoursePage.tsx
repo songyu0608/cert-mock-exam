@@ -16,6 +16,12 @@ const manuscripts = import.meta.glob<string>(
     import: 'default',
   },
 );
+const figureUrls = import.meta.glob<string>('../../docs/ccar-f-course/figures/*.svg', {
+  eager: true,
+  query: '?url&no-inline',
+  import: 'default',
+});
+
 function manuscript(chapter: string, lang: Language) {
   return manuscripts[`../../docs/ccar-f-course/${chapter}-${lang}.md`];
 }
@@ -105,6 +111,13 @@ export default function CoursePage({
                 <ReactMarkdown
                   remarkPlugins={[remarkGfm]}
                   components={{
+                    img: ({ src, alt }) => {
+                      const url =
+                        typeof src === 'string'
+                          ? figureUrls[`../../docs/ccar-f-course/${src}`]
+                          : undefined;
+                      return <img src={url ?? src} alt={alt} />;
+                    },
                     a: ({ href = '', children }) => {
                       const url = readerLink(href);
                       return (

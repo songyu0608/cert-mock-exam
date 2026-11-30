@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="589" viewBox="0 0 600 589" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">MCPで注文記録にたどり着くまで</title>
+  <desc id="desc">ホストアプリ内のモデルが照会を依頼し、アプリのMCPクライアントが注文用MCPサーバーに要求を渡す。サーバーが注文システムを照会し、結果は逆方向に戻る。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="589" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="589" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   06.01</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">MCPで注文記録にたどり着くまで</text>
+    <rect x="28" y="115" width="544" height="166" rx="10" fill="#dfefe5" stroke="#07665c"/>
+    <text x="46" y="145" font-size="18" font-weight="700" fill="#07665c" text-anchor="start">通販アプリ・ホスト</text>
+    <rect x="48" y="172" width="162" height="76" rx="10" fill="#fffefa" stroke="none"/>
+    <text x="129" y="219" font-size="24" font-weight="700" fill="#152f39" text-anchor="middle">モデル</text>
+    <rect x="310" y="172" width="240" height="76" rx="10" fill="#fffefa" stroke="none"/>
+    <text x="430" y="219" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">MCPクライアント</text>
+    <path d="M214 210h90m-7-5 7 5-7 5" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M411 249V329m-5 -6 5 6 5-6" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="314" font-size="20" font-weight="600" fill="#07665c" text-anchor="start">注文B-207の照会要求</text>
+    <rect x="269" y="333" width="283" height="58" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="410" y="370" font-size="22" font-weight="700" fill="#325a93" text-anchor="middle">注文用MCPサーバー</text>
+    <path d="M410 391V434m-5 -6 5 6 5-6" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="269" y="438" width="283" height="58" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="410" y="475" font-size="23" font-weight="700" fill="#325a93" text-anchor="middle">注文システム</text>
+    <path d="M505 436v-43m-5 7 5-7 5 7 M505 331v-79m-5 7 5-7 5 7 M305 231h-91m7-5-7 5 7 5" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+    <text x="34" y="419" font-size="17" font-weight="600" fill="#325a93" text-anchor="start">結果を返す</text>
+    <text x="30" y="550" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">「配送中」の記録がサーバーとクライアントを経てアプリに戻る</text>
+  </g>
+</svg>
