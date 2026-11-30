@@ -14,6 +14,7 @@ import type { Exam } from './data/schema.ts';
 import { onLinkClick, paths, useRoute, type Route } from './router.ts';
 
 // 이론 화면(마크다운 노트 읽기)은 열 때만 내려받는다.
+const CoursePage = lazy(() => import('./pages/CoursePage.tsx'));
 const TheoryView = lazy(() =>
   import('./pages/TheoryView.tsx').then((m) => ({ default: m.TheoryView })),
 );
@@ -36,6 +37,7 @@ export function App() {
   useEffect(() => startAutoSync(), []);
 
   useEffect(() => {
+    if (route.name === 'course') return;
     const guide =
       route.name === 'guide' ? exam?.guides.find((g) => g.id === route.guideId) : undefined;
     const theory = theoryOf(exam, route);
@@ -62,6 +64,12 @@ export function App() {
     }
   }, [exam]);
 
+  if (route.name === 'course')
+    return (
+      <Suspense fallback={<main className="wrap muted">교재를 불러오는 중…</main>}>
+        <CoursePage chapter={route.chapter} lang={route.lang} />
+      </Suspense>
+    );
   if (route.name === 'list') return <ExamList />;
   if (route.name === 'settings') return <SettingsPage />;
   if (route.name === 'guides') return <GuideList />;
