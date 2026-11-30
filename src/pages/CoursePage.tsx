@@ -8,11 +8,14 @@ import { onLinkClick, paths } from '../router.ts';
 type Language = 'ko' | 'ja';
 
 // 완성된 단원만 공개한다. 한국어·일본어 원고는 저장소 문서와 같은 파일을 읽는다.
-const manuscripts = import.meta.glob<string>('../../docs/ccar-f-course/{01,02,03,04}-{ko,ja}.md', {
-  eager: true,
-  query: '?raw',
-  import: 'default',
-});
+const manuscripts = import.meta.glob<string>(
+  '../../docs/ccar-f-course/{01,02,03,04,05}-{ko,ja}.md',
+  {
+    eager: true,
+    query: '?raw',
+    import: 'default',
+  },
+);
 function manuscript(chapter: string, lang: Language) {
   return manuscripts[`../../docs/ccar-f-course/${chapter}-${lang}.md`];
 }
