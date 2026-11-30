@@ -2051,6 +2051,48 @@ details.callout[open] > summary.callout-title {
   min-width: 0;
   line-height: 1.8;
 }
+.course-figure-open {
+  display: inline-grid;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  text-align: start;
+  cursor: zoom-in;
+}
+.course-figure-open img {
+  min-width: 0;
+}
+.course-figure-open span {
+  text-decoration: underline;
+}
+.course-figure-dialog {
+  max-width: calc(100% - 1rem);
+  max-height: calc(100% - 1rem);
+  padding: 0.5rem;
+  border: 1px solid var(--line);
+  background: var(--sheet);
+  color: inherit;
+}
+.course-figure-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.course-figure-dialog::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+.course-figure-dialog form {
+  align-self: end;
+}
+.course-figure-scroll {
+  overflow: auto;
+}
+.course-figure-scroll img {
+  display: block;
+  max-width: none;
+}
 .course-reader > div + div {
   margin-top: 2.5rem;
   scroll-margin-top: 1rem;

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="651" viewBox="0 0 600 651" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">到着予定日が空欄だったら？</title>
+  <desc id="desc">到着予定日が空欄のとき、応対中は照会手順、ツール、回答形式、引き継ぐ根拠を確認し、開発時には再発を防ぐテストを作る。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="651" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="651" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   01.02</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">到着予定日が空欄だったら？</text>
+    <rect x="28" y="111" width="544" height="69" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="46" y="140" font-size="17" font-weight="600" fill="#325a93" text-anchor="start">注文の照会結果</text>
+    <text x="46" y="166" font-size="22" font-weight="600" fill="#152f39" text-anchor="start">配送状況  配送中     /     予定日  未定</text>
+    <text x="30" y="219" font-size="21" font-weight="700" fill="#07665c" text-anchor="start">応対中に判断すること</text>
+    <rect x="28" y="234" width="544" height="58" rx="5" fill="#fffefa" stroke="#ccd5cf"/>
+    <text x="44" y="267" font-size="20" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">1</text>
+    <text x="75" y="268" font-size="20" font-weight="700" fill="#152f39" text-anchor="start">実行順序</text>
+    <text x="215" y="268" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">照会結果が戻ってから答えたか？</text>
+    <rect x="28" y="298" width="544" height="58" rx="5" fill="#eff2eb" stroke="#ccd5cf"/>
+    <text x="44" y="331" font-size="20" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">2</text>
+    <text x="75" y="332" font-size="20" font-weight="700" fill="#152f39" text-anchor="start">ツール設計</text>
+    <text x="215" y="332" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">配送照会と住所変更を区別できるか？</text>
+    <rect x="28" y="362" width="544" height="58" rx="5" fill="#fffefa" stroke="#ccd5cf"/>
+    <text x="44" y="395" font-size="20" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">4</text>
+    <text x="75" y="396" font-size="20" font-weight="700" fill="#152f39" text-anchor="start">回答基準</text>
+    <text x="215" y="396" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">予定日が空欄なら、どう伝えるか？</text>
+    <rect x="28" y="426" width="544" height="58" rx="5" fill="#eff2eb" stroke="#ccd5cf"/>
+    <text x="44" y="459" font-size="20" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">5</text>
+    <text x="75" y="460" font-size="20" font-weight="700" fill="#152f39" text-anchor="start">根拠の保持</text>
+    <text x="215" y="460" font-size="19" font-weight="550" fill="#415b60" text-anchor="start">次の担当にも「未定」が伝わるか？</text>
+    <text x="30" y="534" font-size="21" font-weight="700" fill="#325a93" text-anchor="start">開発チームが確認すること</text>
+    <rect x="28" y="550" width="544" height="76" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="45" y="581" font-size="20" font-weight="600" fill="#325a93" text-anchor="start">3   Claude Codeの設定とワークフロー</text>
+    <text x="75" y="611" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">予定日が空欄の注文で再発防止テスト</text>
+  </g>
+</svg>

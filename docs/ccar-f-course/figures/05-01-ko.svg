@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="484" viewBox="0 0 600 484" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">빈 선반일까, 닫힌 문일까?</title>
+  <desc id="desc">정상 조회 0건은 검색 조건에 맞는 주문이 없다는 뜻이고, 시간 초과는 결과를 받지 못해 건수를 모른다는 뜻이다.</desc>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="484" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="484" rx="0" fill="#a54624" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#a54624" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   05.01</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">빈 선반일까, 닫힌 문일까?</text>
+    <rect x="28" y="116" width="262" height="316" rx="10" fill="#dfefe5" stroke="none"/>
+    <path d="M99 241v-78h120v78m-120-43h120m-120 35h120" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="159" y="181" font-size="23" font-weight="700" fill="#07665c" text-anchor="middle" font-family="Consolas, monospace">0</text>
+    <text x="159" y="287" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">정상 조회 · 0건</text>
+    <text x="159" y="340" font-size="21" font-weight="600" fill="#152f39" text-anchor="middle">이번 조건과 일치하는</text>
+    <text x="159" y="372" font-size="22" font-weight="700" fill="#152f39" text-anchor="middle">주문이 없음</text>
+    <rect x="310" y="116" width="262" height="316" rx="10" fill="#fae6d7" stroke="none"/>
+    <rect x="396" y="153" width="90" height="91" rx="3" fill="#fffefa" stroke="#a54624"/>
+    <path d="M406 240v-78h70v78" fill="none" stroke="#a54624" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="458" y="201" width="8" height="8" rx="4" fill="#a54624" stroke="none"/>
+    <text x="441" y="287" font-size="22" font-weight="700" fill="#a54624" text-anchor="middle">조회 시간 초과</text>
+    <text x="441" y="340" font-size="21" font-weight="600" fill="#152f39" text-anchor="middle">문을 열어 보지 못해</text>
+    <text x="441" y="372" font-size="22" font-weight="700" fill="#152f39" text-anchor="middle">건수는 알 수 없음</text>
+    <text x="300" y="462" font-size="18" font-weight="550" fill="#415b60" text-anchor="middle">다음 담당자에게 결과와 실패를 구별해 전달합니다.</text>
+  </g>
+</svg>

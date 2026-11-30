@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="503" viewBox="0 0 600 503" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">두 점포의 답은 어디에 모일까?</title>
+  <desc id="desc">코디네이터가 동부점과 서부점 담당자에게 일반 상품의 기한·반송료 조사를 각각 맡긴다. 각 결과와 조항은 코디네이터로 돌아와 고객 답변에 합쳐진다.</desc>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="503" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="503" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   09.03</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">두 점포의 답은 어디에 모일까?</text>
+    <rect x="96" y="113" width="408" height="65" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="300" y="153" font-size="22" font-weight="700" fill="#07665c" text-anchor="middle">코디네이터 · 원래 질문 보관</text>
+    <path d="M300 178v13M161 206v-15H439v15" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="209" width="262" height="115" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="44" y="238" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">동부점 담당</text>
+    <text x="44" y="275" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">일반 상품 기한</text>
+    <text x="44" y="305" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">반송료와 근거 조항</text>
+    <rect x="310" y="209" width="262" height="115" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="326" y="238" font-size="17" font-weight="700" fill="#325a93" text-anchor="start">서부점 담당</text>
+    <text x="326" y="275" font-size="23" font-weight="600" fill="#152f39" text-anchor="start">일반 상품 기한</text>
+    <text x="326" y="305" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">반송료와 근거 조항</text>
+    <path d="M161 324v12H439v-12" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M300 336V373m-5 -6 5 6 5-6" fill="none" stroke="#415b60" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="389" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
+    <text x="46" y="418" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">코디네이터가 두 결과를 받으면</text>
+    <text x="46" y="449" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">원래 질문에 맞춰 점포별 조건을 대조</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="502" viewBox="0 0 600 502" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">네 칸 중 어느 근거가 빠졌을까?</title>
+  <desc id="desc">동부점 기한과 양쪽 반송료는 확인됐다. 서부점 기한만 재조사해 규정 제3조의 수령 다음 날부터 7일 이내라는 근거를 기존 표에 보완한다.</desc>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="502" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="502" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   09.05</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">네 칸 중 어느 근거가 빠졌을까?</text>
+    <text x="30" y="119" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">일반 상품 · 고객 사정으로 반품하는 경우</text>
+    <text x="270" y="171" font-size="22" font-weight="700" fill="#325a93" text-anchor="middle">동부점</text>
+    <text x="471" y="171" font-size="22" font-weight="700" fill="#325a93" text-anchor="middle">서부점</text>
+    <text x="31" y="226" font-size="20" font-weight="600" fill="#152f39" text-anchor="start">신청 기한</text>
+    <rect x="175" y="186" width="185" height="58" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="267" y="224" font-size="21" font-weight="650" fill="#07665c" text-anchor="middle">14일 · 제2조</text>
+    <rect x="375" y="186" width="190" height="58" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="470" y="224" font-size="21" font-weight="650" fill="#a54624" text-anchor="middle">근거 미확인</text>
+    <text x="31" y="294" font-size="20" font-weight="600" fill="#152f39" text-anchor="start">반송료</text>
+    <rect x="175" y="254" width="185" height="58" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="267" y="292" font-size="21" font-weight="650" fill="#07665c" text-anchor="middle">고객 · 제4조</text>
+    <rect x="375" y="254" width="190" height="58" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="470" y="292" font-size="21" font-weight="650" fill="#07665c" text-anchor="middle">고객 · 제5조</text>
+    <path d="M565 216h15v119h-84m7-5-7 5 7 5" fill="none" stroke="#a54624" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="31" y="350" font-size="20" font-weight="600" fill="#a54624" text-anchor="start">서부점 담당자에게 기한과 조항만 다시 요청</text>
+    <rect x="28" y="392" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
+    <text x="46" y="421" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">서부점 규정 제3조</text>
+    <text x="46" y="452" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">수령 다음 날을 1일째로 세어 7일 이내</text>
+  </g>
+</svg>

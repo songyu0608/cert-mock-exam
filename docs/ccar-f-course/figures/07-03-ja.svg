@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="535" viewBox="0 0 600 535" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">フックはいつ動く？</title>
+  <desc id="desc">実行前のフックは未承認の6,800円の返金を止める。実行後のフックは照会結果の異なる配達完了コードをdeliveredにそろえる。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="535" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="535" rx="0" fill="#a54624" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#a54624" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   07.03</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">フックはいつ動く？</text>
+    <rect x="28" y="114" width="544" height="158" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="46" y="145" font-size="19" font-weight="700" fill="#a54624" text-anchor="start" font-family="Consolas, monospace">PreToolUse</text>
+    <text x="46" y="186" font-size="24" font-weight="600" fill="#152f39" text-anchor="start">6,800円の返金要求</text>
+    <path d="M281 178h50m-7-5 7 5-7 5" fill="none" stroke="#a54624" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="352" y="186" font-size="22" font-weight="600" fill="#a54624" text-anchor="start">承認記録なし</text>
+    <text x="46" y="240" font-size="20" font-weight="600" fill="#152f39" text-anchor="start">5,000円超 → 実行前に保留・返金は未実行</text>
+    <rect x="28" y="300" width="544" height="167" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="46" y="332" font-size="19" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">PostToolUse</text>
+    <text x="46" y="371" font-size="22" font-weight="600" fill="#152f39" text-anchor="start">照会結果  2  /  DEL</text>
+    <path d="M285 363h48m-7-5 7 5-7 5" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="353" y="371" font-size="23" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">delivered</text>
+    <text x="46" y="420" font-size="22" font-weight="600" fill="#152f39" text-anchor="start">照会が終わってから配送状況の表記を統一</text>
+    <text x="46" y="447" font-size="17" font-weight="600" fill="#415b60" text-anchor="start">どちらのコードも「配達完了」を表す</text>
+    <text x="31" y="507" font-size="18" font-weight="600" fill="#415b60" text-anchor="start">止めたい操作と整えたい結果に応じて実行時点を選びます。</text>
+  </g>
+</svg>

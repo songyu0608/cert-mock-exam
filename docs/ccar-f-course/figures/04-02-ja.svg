@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="492" viewBox="0 0 600 492" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">依頼が変わるとツールも変わる</title>
+  <desc id="desc">返品できるかを照会すると、返品条件だけが返る。お客様が返品を希望し、申し込みが受け付けられると受付番号が発行される。</desc>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="492" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="492" rx="0" fill="#07665c" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#07665c" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   04.02</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">依頼が変わるとツールも変わる</text>
+    <rect x="28" y="118" width="262" height="90" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="43" y="149" font-size="17" font-weight="600" fill="#325a93" text-anchor="start">可否を質問</text>
+    <text x="43" y="185" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">「返品できますか」</text>
+    <path d="M159 210V241m-5 -6 5 6 5-6" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="245" width="262" height="53" rx="10" fill="#fffefa" stroke="#ccd5cf"/>
+    <text x="159" y="278" font-size="17" font-weight="700" fill="#325a93" text-anchor="middle" font-family="Consolas, monospace">check_return_eligibility</text>
+    <path d="M159 299V331m-5 -6 5 6 5-6" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="335" width="262" height="116" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="44" y="381" font-size="23" font-weight="700" fill="#325a93" text-anchor="start">可否とその理由</text>
+    <text x="44" y="419" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">受付の記録は増えない</text>
+    <rect x="310" y="118" width="262" height="90" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="325" y="149" font-size="17" font-weight="600" fill="#07665c" text-anchor="start">申し込みを依頼</text>
+    <text x="325" y="185" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">「返品を申し込みます」</text>
+    <path d="M441 210V241m-5 -6 5 6 5-6" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="310" y="245" width="262" height="53" rx="10" fill="#fffefa" stroke="#ccd5cf"/>
+    <text x="441" y="278" font-size="17" font-weight="700" fill="#07665c" text-anchor="middle" font-family="Consolas, monospace">create_return_request</text>
+    <path d="M441 299V331m-5 -6 5 6 5-6" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="310" y="335" width="262" height="116" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="326" y="381" font-size="23" font-weight="700" fill="#07665c" text-anchor="start">受付番号を発行</text>
+    <text x="326" y="419" font-size="21" font-weight="600" fill="#152f39" text-anchor="start">申し込みを1件登録</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="482" viewBox="0 0 600 482" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">재시도를 멈췄을 때 무엇이 남을까?</title>
+  <desc id="desc">B-207 주문은 확인됐지만 규정 조회가 두 번 시간 초과되어 반품 가능 여부는 미확인 상태로 인계한다.</desc>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif">
+    <rect x="0" y="0" width="600" height="482" rx="0" fill="#f8f7f1" stroke="none"/>
+    <rect x="0" y="0" width="8" height="482" rx="0" fill="#a54624" stroke="none"/>
+    <text x="28" y="35" font-size="17" font-weight="700" fill="#a54624" text-anchor="start" font-family="Consolas, monospace">CCAR-F   /   03.03</text>
+    <text x="28" y="81" font-size="31" font-weight="750" fill="#152f39" text-anchor="start">재시도를 멈췄을 때 무엇이 남을까?</text>
+    <rect x="28" y="115" width="544" height="65" rx="10" fill="#dfefe5" stroke="none"/>
+    <text x="46" y="154" font-size="21" font-weight="700" fill="#07665c" text-anchor="start">주문 조회</text>
+    <text x="230" y="154" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">B-207 · 일반 상품, 5일 전 배송</text>
+    <path d="M55 180v14" fill="none" stroke="#07665c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="194" width="544" height="65" rx="10" fill="#e4edf8" stroke="none"/>
+    <text x="46" y="233" font-size="21" font-weight="700" fill="#325a93" text-anchor="start">규정 조회 1회</text>
+    <text x="230" y="233" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">시간 초과 → 다시 조회</text>
+    <path d="M55 259v14" fill="none" stroke="#325a93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="273" width="544" height="65" rx="10" fill="#fae6d7" stroke="none"/>
+    <text x="46" y="312" font-size="21" font-weight="700" fill="#a54624" text-anchor="start">규정 조회 2회</text>
+    <text x="230" y="312" font-size="19" font-weight="600" fill="#152f39" text-anchor="start">시간 초과 → 설정된 시도 횟수 소진</text>
+    <rect x="28" y="378" width="544" height="79" rx="10" fill="#152f39" stroke="none"/>
+    <text x="46" y="407" font-size="17" font-weight="650" fill="#c4dfd2" text-anchor="start">인계할 상태</text>
+    <text x="46" y="438" font-size="22" font-weight="650" fill="#fffefa" text-anchor="start">주문 확인 완료  /  반품 가능 여부 미확인</text>
+  </g>
+</svg>
