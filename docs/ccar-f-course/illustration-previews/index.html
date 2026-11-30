@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ko">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>CCAR-F · 1–10단원 삽화</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #edf0ea;
+      color: #152f39;
+      font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+    }
+    header {
+      background: #152f39;
+      color: white;
+      padding: 1.2rem max(4vw, 1rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    h1 {
+      font-size: 1.25rem;
+      margin: 0;
+    }
+    button {
+      font: inherit;
+      color: white;
+      background: transparent;
+      border: 1px solid #a7c9bf;
+      border-radius: 0.4rem;
+      padding: 0.35rem 0.75rem;
+      cursor: pointer;
+    }
+    button[aria-pressed='true'] {
+      background: #d7eade;
+      color: #14382f;
+    }
+    main {
+      max-width: 1280px;
+      padding: 1.3rem;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 450px), 1fr));
+      gap: 1.25rem;
+      align-items: start;
+    }
+    figure {
+      margin: 0;
+      border: 1px solid #cbd4cc;
+      border-radius: 0.6rem;
+      overflow: hidden;
+    }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    img[hidden] {
+      display: none;
+    }
+  </style>
+  <header>
+    <h1>CCAR-F · 1–10단원 삽화</h1>
+    <div>
+      <button lang="ko" aria-pressed="true">한국어</button>
+      <button lang="ja" aria-pressed="false">日本語</button>
+    </div>
+  </header>
+  <main>
+    <figure>
+      <img
+        lang="ko"
+        alt="배송 예정일이 비었을 때 상담 중에는 조회 순서, 도구, 답변 형식, 인계할 근거를 확인하고 개발팀은 재발 방지 테스트를 만든다."
+        src="../figures/01-02-ko.svg"
+      /><img
+        lang="ja"
+        alt="到着予定日が空欄のとき、応対中は照会手順、ツール、回答形式、引き継ぐ根拠を確認し、開発時には再発を防ぐテストを作る。"
+        src="../figures/01-02-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="모델이 A-104 조회를 요청하면 앱이 주문 시스템을 조회합니다. 배송 상태는 그 결과가 돌아와야 알 수 있습니다."
+        src="../figures/02-03-ko.svg"
+      /><img
+        lang="ja"
+        alt="モデルの依頼でアプリが注文A-104を照会し、結果が戻って初めて配送状況が分かります。"
+        src="../figures/02-03-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="앱은 stop_reason을 읽는다. tool_use이면 실행 결과를 넣어 다시 모델을 호출하고, end_turn이면 이번 턴을 마친다. max_tokens이면 답의 완결 여부를 확인한다."
+        src="../figures/03-02-ko.svg"
+      /><img
+        lang="ja"
+        alt="アプリはstop_reasonを読む。tool_useなら実行結果を渡してモデルを再度呼び出し、end_turnなら今回のターンを終える。max_tokensなら回答が完結したかを確かめる。"
+        src="../figures/03-02-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="B-207 주문은 확인됐지만 규정 조회가 두 번 시간 초과되어 반품 가능 여부는 미확인 상태로 인계한다."
+        src="../figures/03-03-ko.svg"
+      /><img
+        lang="ja"
+        alt="注文B-207は確認済み。規定照会が2回タイムアウトしたので返品の可否は未確認として引き継ぐ。"
+        src="../figures/03-03-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="반품 가능 여부를 조회하면 조건만 돌려주고, 고객이 신청한 뒤 접수할 때만 R-18 기록이 생긴다."
+        src="../figures/04-02-ko.svg"
+      /><img
+        lang="ja"
+        alt="返品可否の照会では条件を返し、お客様の依頼を受けて申し込みを登録したときにだけ受付番号R-18ができる。"
+        src="../figures/04-02-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="정상 조회 0건은 검색 조건에 맞는 주문이 없다는 뜻이고, 시간 초과는 결과를 받지 못해 건수를 모른다는 뜻이다."
+        src="../figures/05-01-ko.svg"
+      /><img
+        lang="ja"
+        alt="正常終了の0件は検索条件に合う注文がなかったという結果。タイムアウトでは応答がなく件数は分からない。"
+        src="../figures/05-01-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="환불 요청 미도착과 등록 후 응답 유실은 앱에서 같은 시간 초과로 보입니다. RF-31의 처리 기록을 확인하세요."
+        src="../figures/05-04-ko.svg"
+      /><img
+        lang="ja"
+        alt="要求が届かなくても、登録後に応答が失われてもアプリからはタイムアウトに見えます。RF-31の処理記録を確認します。"
+        src="../figures/05-04-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="호스트 앱 안의 모델이 조회를 요청한다. 앱의 MCP 클라이언트는 주문 MCP 서버와 통신하며 서버가 주문 시스템을 조회한다. 배송 기록은 반대 방향으로 돌아온다."
+        src="../figures/06-01-ko.svg"
+      /><img
+        lang="ja"
+        alt="ホストアプリ内のモデルが照会を依頼し、アプリのMCPクライアントが注文用MCPサーバーに要求を渡す。サーバーが注文システムを照会し、結果は逆方向に戻る。"
+        src="../figures/06-01-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="실행 전 훅은 미승인 6,800엔 환불을 차단한다. 실행 후 훅은 조회가 끝난 뒤 서로 다른 시스템의 배송 완료 표기를 공통값 delivered로 바꾼다."
+        src="../figures/07-03-ko.svg"
+      /><img
+        lang="ja"
+        alt="実行前のフックは未承認の6,800円の返金を止める。実行後のフックは照会結果の異なる配達完了コードをdeliveredにそろえる。"
+        src="../figures/07-03-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="09:18에 고객이 310호로 정정했습니다. 14:10에 배달 완료 상태를 조회했지만 실제 배달 시각은 응답에 없습니다."
+        src="../figures/08-02-ko.svg"
+      /><img
+        lang="ja"
+        alt="09:18にお客様が310号室と訂正。14:10の照会で配達完了を確認しましたが、実際の配達時刻は応答にありません。"
+        src="../figures/08-02-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="코디네이터가 동부점과 서부점 담당자에게 일반 상품의 기한·반송료 조사를 각각 맡긴다. 각 결과와 조항은 코디네이터로 돌아와 고객 답변에 합쳐진다."
+        src="../figures/09-03-ko.svg"
+      /><img
+        lang="ja"
+        alt="コーディネーターが東店と西店の担当に通常商品の期限と返送料を依頼し、各店の値と条項を受け取って回答をまとめる。"
+        src="../figures/09-03-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="동부점 기한과 양쪽 반송료는 확인됐다. 서부점 기한만 재조사해 규정 제3조의 수령 다음 날부터 7일 이내라는 근거를 기존 표에 보완한다."
+        src="../figures/09-05-ko.svg"
+      /><img
+        lang="ja"
+        alt="東店の期限と両店の返送料は確認済み。西店の期限だけを再照会し、第3条の「受取日の翌日から7日以内」を補う。"
+        src="../figures/09-05-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="자료 A를 읽은 직후 세션을 포크하면 A가 복사된다. 분기 후 부모가 찾은 자료 B는 포크에 자동으로 들어가지 않으며 별도 신규 호출에는 A와 B 모두 명시적으로 전달해야 한다."
+        src="../figures/10-01-ko.svg"
+      /><img
+        lang="ja"
+        alt="資料Aを読んだ直後のフォークにはAが含まれる。親が分岐後に取得したBは別途渡す。通常の新規呼び出しでは必要なA・Bを明示して渡す。"
+        src="../figures/10-01-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="일본몰 안내 A 2절은 미개봉품의 구매 후 14일 이내 신청만 뒷받침한다. 반송료 페이지 B는 조회에 실패해 부담 주체는 미확인이다."
+        src="../figures/10-03-ko.svg"
+      /><img
+        lang="ja"
+        alt="日本向けストアの資料A第2節は未開封品の申込期限を裏付ける。資料Bは取得できず、返送料の負担者は未確認。"
+        src="../figures/10-03-ja.svg"
+        hidden
+      />
+    </figure>
+  </main>
+  <script>
+    for (const btn of document.querySelectorAll('button'))
+      btn.onclick = () => {
+        document.documentElement.lang = btn.lang;
+        document.querySelector('h1').textContent =
+          btn.lang === 'ko' ? 'CCAR-F · 1–10단원 삽화' : 'CCAR-F · 第1〜10章の図解';
+        document.querySelectorAll('img').forEach((img) => (img.hidden = img.lang !== btn.lang));
+        document
+          .querySelectorAll('button')
+          .forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      };
+  </script>
+</html>
