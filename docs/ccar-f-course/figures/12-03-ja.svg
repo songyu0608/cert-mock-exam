@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="524" viewBox="0 0 600 524" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">なぜ2400は検証を通ったのか</title>
+  <desc id="desc">領収書の小計2,400円と税240円を足すと2,640円になる。抽出値2400は整数の検証を通るが、原本の合計2,640円と照合すると誤りが分かる。</desc>
+  <rect width="600" height="524" fill="#f8f7f1"/>
+  <rect width="8" height="524" fill="#07665c"/>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" fill="#152f39">
+    <text x="28" y="37" font-size="17" font-weight="650" fill="#07665c">CCAR-F   /   12.03</text>
+    <text x="28" y="82" font-size="30" font-weight="750" fill="#152f39">なぜ2400は検証を通ったのか</text>
+    <rect x="28" y="109" width="255" height="233" rx="10" fill="#e4edf8"/>
+    <rect x="314" y="109" width="258" height="233" rx="10" fill="#f3e7d7"/>
+    <text x="47" y="146" font-size="22" font-weight="700" fill="#152f39">領収書の原本</text>
+    <text x="47" y="196" font-size="19" font-weight="600" fill="#152f39">小計</text>
+    <text x="261" y="196" font-size="21" font-weight="650" fill="#152f39" text-anchor="end">2,400円</text>
+    <text x="47" y="235" font-size="19" font-weight="600" fill="#152f39">税</text>
+    <text x="261" y="235" font-size="21" font-weight="650" fill="#152f39" text-anchor="end">240円</text>
+    <path d="M48 260h211" stroke="#738793" stroke-width="2"/>
+    <text x="47" y="304" font-size="21" font-weight="700" fill="#152f39">合計</text>
+    <text x="261" y="304" font-size="24" font-weight="700" fill="#075d56" text-anchor="end">2,640円</text>
+    <text x="333" y="146" font-size="22" font-weight="700" fill="#152f39">抽出した候補</text>
+    <text x="333" y="195" font-size="24" font-weight="700" fill="#152f39">amount: 2400</text>
+    <text x="333" y="242" font-size="17" font-weight="600" fill="#152f39">型の検証</text>
+    <text x="333" y="272" font-size="22" font-weight="700" fill="#152f39">整数 → 通過</text>
+    <text x="333" y="311" font-size="17" font-weight="600" fill="#152f39">どの行から読んだ？</text>
+    <rect x="28" y="369" width="544" height="124" rx="10" fill="#dfefe5"/>
+    <text x="49" y="404" font-size="19" font-weight="700" fill="#075d56">原本と照合 · 合計欄を確認</text>
+    <text x="49" y="443" font-size="27" font-weight="750" fill="#152f39">2,400 + 240 = 2,640</text>
+    <text x="49" y="475" font-size="18" font-weight="600" fill="#152f39">2400は小計。合計の項目に入るのは2640。</text>
+  </g>
+</svg>

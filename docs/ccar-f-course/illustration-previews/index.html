@@ -3,7 +3,7 @@
   <meta charset="utf-8" /><meta
     name="viewport"
     content="width=device-width,initial-scale=1"
-  /><title>CCAR-F · 1–11단원 삽화</title>
+  /><title>CCAR-F · 1–12단원 삽화</title>
   <style>
     * {
       box-sizing: border-box;
@@ -66,7 +66,7 @@
     }
   </style>
   <header>
-    <h1>CCAR-F · 1–11단원 삽화</h1>
+    <h1>CCAR-F · 1–12단원 삽화</h1>
     <div>
       <button lang="ko" aria-pressed="true">한국어</button>
       <button lang="ja" aria-pressed="false">日本語</button>
@@ -254,13 +254,26 @@
         hidden
       />
     </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="영수증의 소계 2,400엔과 세금 240엔을 더하면 2,640엔이다. 추출값 2,400은 정수 검사를 통과하지만 원문의 합계 2,640과 대조하면 오류가 드러난다."
+        src="../figures/12-03-ko.svg"
+      />
+      <img
+        lang="ja"
+        alt="領収書の小計2,400円と税240円を足すと2,640円になる。抽出値2400は整数の検証を通るが、原本の合計2,640円と照合すると誤りが分かる。"
+        src="../figures/12-03-ja.svg"
+        hidden
+      />
+    </figure>
   </main>
   <script>
     for (const btn of document.querySelectorAll('button'))
       btn.onclick = () => {
         document.documentElement.lang = btn.lang;
         document.querySelector('h1').textContent =
-          btn.lang === 'ko' ? 'CCAR-F · 1–11단원 삽화' : 'CCAR-F · 第1〜11章の図解';
+          btn.lang === 'ko' ? 'CCAR-F · 1–12단원 삽화' : 'CCAR-F · 第1〜12章の図解';
         document.querySelectorAll('img').forEach((img) => (img.hidden = img.lang !== btn.lang));
         document
           .querySelectorAll('button')

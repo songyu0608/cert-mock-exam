@@ -10,7 +10,7 @@ type Language = 'ko' | 'ja';
 
 // 완성된 단원만 공개한다. 한국어·일본어 원고는 저장소 문서와 같은 파일을 읽는다.
 const manuscripts = import.meta.glob<string>(
-  '../../docs/ccar-f-course/{01,02,03,04,05,06,07,08,09,10,11}-{ko,ja}.md',
+  '../../docs/ccar-f-course/{01,02,03,04,05,06,07,08,09,10,11,12}-{ko,ja}.md',
   {
     eager: true,
     query: '?raw',
