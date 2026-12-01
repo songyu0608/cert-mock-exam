@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="580" viewBox="0 0 600 580" role="img" lang="ko" aria-labelledby="title desc">
   <title id="title">이 파일은 어떤 규칙을 읽을까?</title>
-  <desc id="desc">루트의 공통 지침은 세 파일에 적용된다. 테스트 파일용 규칙는 api/total.test.ts와 web/cart.test.ts에 적용되고 api/total.ts에는 적용되지 않는다.</desc>
+  <desc id="desc">루트의 공통 지침은 세 파일에 적용된다. 테스트 파일용 규칙은 api/total.test.ts와 web/cart.test.ts에 적용되고 api/total.ts에는 적용되지 않는다.</desc>
   <rect width="600" height="580" fill="#f8f7f1"/>
   <rect width="8" height="580" fill="#07665c"/>
   <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" fill="#152f39">
