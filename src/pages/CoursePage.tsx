@@ -10,7 +10,7 @@ type Language = 'ko' | 'ja';
 
 // 완성된 단원만 공개한다. 한국어·일본어 원고는 저장소 문서와 같은 파일을 읽는다.
 const manuscripts = import.meta.glob<string>(
-  '../../docs/ccar-f-course/{01,02,03,04,05,06,07,08,09,10,11,12,13,14,15,16,17}-{ko,ja}.md',
+  '../../docs/ccar-f-course/{01,02,03,04,05,06,07,08,09,10,11,12,13,14,15,16,17,18}-{ko,ja}.md',
   {
     eager: true,
     query: '?raw',
@@ -79,9 +79,10 @@ function readerLink(href: string) {
   if (href === 'README.md') return paths.course();
   const chapter = /^(\d+)-(ko|ja)\.md(#.*)?$/.exec(href);
   if (chapter) return paths.chapter(chapter[1]!, chapter[2] as Language) + (chapter[3] ?? '');
-  const theory = /^\.\.\/\.\.\/exams\/anthropic-ccar-f\/theory\/(ko|ja)\/.+\/([^/]+)\.md$/.exec(
-    href,
-  );
+  const theory =
+    /^\.\.\/\.\.\/exams\/anthropic-ccar-f\/theory\/(ko|ja|lectures-ko)\/(?:[^/]+\/)*([^/]+)\.md$/.exec(
+      href,
+    );
   if (theory) return paths.theory('anthropic-ccar-f', theory[1], decodeURIComponent(theory[2]!));
   if (href === '../../exams/anthropic-ccar-f/guides/official-guide.html')
     return paths.guide('anthropic-ccar-f', 'official-guide');
