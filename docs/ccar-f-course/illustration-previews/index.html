@@ -3,7 +3,7 @@
   <meta charset="utf-8" /><meta
     name="viewport"
     content="width=device-width,initial-scale=1"
-  /><title>CCAR-F · 1–14단원 삽화</title>
+  /><title>CCAR-F · 1–15단원 삽화</title>
   <style>
     * {
       box-sizing: border-box;
@@ -66,7 +66,7 @@
     }
   </style>
   <header>
-    <h1>CCAR-F · 1–14단원 삽화</h1>
+    <h1>CCAR-F · 1–15단원 삽화</h1>
     <div>
       <button lang="ko" aria-pressed="true">한국어</button>
       <button lang="ja" aria-pressed="false">日本語</button>
@@ -293,13 +293,26 @@
         hidden
       />
     </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="화면에 보인 未確定를 Grep으로 찾고, Read로 함수와 호출자를 확인한다. 테스트 파일 이름만 찾을 때는 Glob으로 .test.ts로 끝나는 후보를 좁힌다."
+        src="../figures/15-01-ko.svg"
+      />
+      <img
+        lang="ja"
+        alt="画面に出た「未確定」はGrepで本文を検索し、Readで関数と呼び出し元を確認する。テストファイル名を探すときはGlobで末尾が.test.tsの候補を絞る。"
+        src="../figures/15-01-ja.svg"
+        hidden
+      />
+    </figure>
   </main>
   <script>
     for (const btn of document.querySelectorAll('button'))
       btn.onclick = () => {
         document.documentElement.lang = btn.lang;
         document.querySelector('h1').textContent =
-          btn.lang === 'ko' ? 'CCAR-F · 1–14단원 삽화' : 'CCAR-F · 第1〜14章の図解';
+          btn.lang === 'ko' ? 'CCAR-F · 1–15단원 삽화' : 'CCAR-F · 第1〜15章の図解';
         document.querySelectorAll('img').forEach((img) => (img.hidden = img.lang !== btn.lang));
         document
           .querySelectorAll('button')
