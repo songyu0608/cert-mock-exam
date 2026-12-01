@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="430" viewBox="0 0 600 430" role="img" aria-labelledby="title desc" lang="ja">
+<title id="title">発注番号を確定できるか</title>
+<desc id="desc">原本に発注番号欄がなければ未記載と記録する。原本と抽出値が違えば修正し、文字が読めなければ該当箇所を示して確認を依頼する。</desc>
+<rect width="600" height="430" rx="20" fill="#f8f7f1"/>
+<g fill="#152f39" text-anchor="middle" font-family="Yu Gothic, Meiryo, sans-serif">
+<text x="300" y="45" font-size="26" font-weight="700">発注番号を確定できるか</text>
+<rect x="20" y="75" width="263" height="90" rx="13" fill="#e2edf2"/><rect x="326" y="75" width="254" height="90" rx="13" fill="#dfede5"/><path d="M288 120h30m-9 -8 9 8-9 8" fill="none" stroke="#35625b" stroke-width="3"/><text x="151" y="113" font-size="19" font-weight="700">伝票A・原本に欄がない</text><text x="151" y="143" font-size="17">番号は任意項目</text><text x="453" y="113" font-size="19" font-weight="700">未記載として記録</text><text x="453" y="143" font-size="17">null</text>
+<rect x="20" y="193" width="263" height="90" rx="13" fill="#e2edf2"/><rect x="326" y="193" width="254" height="90" rx="13" fill="#dfede5"/><path d="M288 238h30m-9 -8 9 8-9 8" fill="none" stroke="#35625b" stroke-width="3"/><text x="151" y="231" font-size="19" font-weight="700">伝票B・原本は8041</text><text x="151" y="261" font-size="17">抽出結果は8014</text><text x="453" y="231" font-size="19" font-weight="700">原本と照合して修正</text><text x="453" y="261" font-size="17">8041</text>
+<rect x="20" y="311" width="263" height="90" rx="13" fill="#e2edf2"/><rect x="326" y="311" width="254" height="90" rx="13" fill="#dfede5"/><path d="M288 356h30m-9 -8 9 8-9 8" fill="none" stroke="#35625b" stroke-width="3"/><text x="151" y="349" font-size="19" font-weight="700">伝票C・原本は804?</text><text x="151" y="379" font-size="17">末尾が3か8か読めない</text><text x="453" y="349" font-size="19" font-weight="700">人に確認を依頼</text><text x="453" y="379" font-size="17">該当箇所を示す</text>
+</g></svg>
