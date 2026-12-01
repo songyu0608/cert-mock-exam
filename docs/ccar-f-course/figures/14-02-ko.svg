@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="580" viewBox="0 0 600 580" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">이 파일은 어떤 규칙을 읽을까?</title>
+  <desc id="desc">루트의 공통 지침은 세 파일에 적용된다. 테스트 파일용 규칙는 api/total.test.ts와 web/cart.test.ts에 적용되고 api/total.ts에는 적용되지 않는다.</desc>
+  <rect width="600" height="580" fill="#f8f7f1"/>
+  <rect width="8" height="580" fill="#07665c"/>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" fill="#152f39">
+    <text x="28" y="35" font-size="17" font-weight="600">CCAR-F   /   14.02</text>
+    <text x="28" y="83" font-size="29" font-weight="750">이 파일은 어떤 규칙을 읽을까?</text>
+    <rect x="28" y="109" width="544" height="177" rx="9" fill="#e4edf8"/>
+    <path d="M59 150v91m0-58h22m-22 58h22" fill="none" stroke="#526e79" stroke-width="2"/>
+    <text x="44" y="144" font-size="20" font-weight="700">expenses/</text>
+    <text x="88" y="186" font-size="21" font-weight="700">CLAUDE.md</text>
+    <text x="111" y="213" font-size="17" font-weight="600">@docs/money.md</text>
+    <text x="88" y="247" font-size="21" font-weight="700">.claude/rules/refund-tests.md</text>
+    <text x="111" y="274" font-size="17" font-weight="600">paths: ["**/*.test.ts"]</text>
+    <text x="38" y="331" font-size="18" font-weight="600">대상 파일</text>
+    <text x="306" y="331" font-size="17" font-weight="600">금액 규약</text>
+    <text x="446" y="331" font-size="17" font-weight="600">테스트 규약</text>
+    <rect x="28" y="345" width="544" height="48" rx="8" fill="#e7e9e6"/>
+    <text x="40" y="377" font-size="19" font-weight="600">api/total.ts</text>
+    <text x="312" y="377" font-size="19" font-weight="600">적용</text>
+    <text x="451" y="377" font-size="19" font-weight="600">대상 밖</text>
+    <rect x="28" y="401" width="544" height="48" rx="8" fill="#dfefe5"/>
+    <text x="40" y="433" font-size="19" font-weight="600">api/total.test.ts</text>
+    <text x="312" y="433" font-size="19" font-weight="600">적용</text>
+    <text x="451" y="433" font-size="19" font-weight="600">적용</text>
+    <rect x="28" y="457" width="544" height="48" rx="8" fill="#dfefe5"/>
+    <text x="40" y="489" font-size="19" font-weight="600">web/cart.test.ts</text>
+    <text x="312" y="489" font-size="19" font-weight="600">적용</text>
+    <text x="451" y="489" font-size="19" font-weight="600">적용</text>
+    <text x="28" y="549" font-size="17" font-weight="600">폴더가 달라도 이름이 .test.ts로 끝나면 같은 규칙을 읽는다.</text>
+  </g>
+</svg>
