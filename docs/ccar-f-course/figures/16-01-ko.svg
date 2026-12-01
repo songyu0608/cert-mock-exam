@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="462" viewBox="0 0 600 462" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">PR이 열리면 누가 무엇을 확인할까?</title>
+<desc id="desc">PR이 열리면 자동 검사와 사람의 리뷰가 병렬로 시작될 수 있다. 새 커밋에서는 바뀐 코드를 다시 검사하고 병합 조건을 충족했는지 확인한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m1 1 7 4-7 4" fill="none" stroke="#34635f" stroke-width="1.8"/></marker></defs>
+<rect width="600" height="462" rx="20" fill="#f8f7f1"/>
+<g fill="#152f39" font-family="Malgun Gothic, Noto Sans KR, sans-serif" text-anchor="middle">
+<text x="300" y="43" font-size="25" font-weight="700">PR이 열리면 누가 무엇을 확인할까?</text>
+<rect x="100" y="64" width="400" height="77" rx="14" fill="#dcebe5"/><text x="300" y="96" font-size="21" font-weight="700">변경 제안 · 새 커밋</text><text x="300" y="123" font-size="16">현재 코드로 두 검토를 시작할 수 있다</text>
+<g stroke="#34635f" fill="none" stroke-width="3" marker-end="url(#arrow)"><path d="M300 141v17H157v25"/><path d="M300 141v17h143v25"/><path d="M157 286v22h143v21"/><path d="M443 286v22H300" marker-end="none"/></g>
+<rect x="30" y="188" width="254" height="98" rx="14" fill="#dfebf1"/><rect x="316" y="188" width="254" height="98" rx="14" fill="#e3ece2"/>
+<text x="157" y="219" font-size="21" font-weight="700">CI 자동 검사</text><text x="157" y="247" font-size="17">빌드와 테스트 실행</text><text x="157" y="272" font-size="16">실행 결과를 기록</text>
+<text x="443" y="219" font-size="21" font-weight="700">사람의 리뷰</text><text x="443" y="247" font-size="17">코드와 요구 사항 비교</text><text x="443" y="272" font-size="16">승인 또는 수정 요청</text>
+<rect x="30" y="334" width="540" height="78" rx="14" fill="#dcebe5"/><text x="300" y="367" font-size="21" font-weight="700">팀이 정한 병합 조건 확인</text><text x="300" y="395" font-size="16">이 예에서는 필수 검사 통과와 담당자 승인이 모두 필요하다.</text><text x="300" y="441" font-size="16">수정 커밋이 올라오면 바뀐 코드를 다시 확인한다.</text>
+</g></svg>
