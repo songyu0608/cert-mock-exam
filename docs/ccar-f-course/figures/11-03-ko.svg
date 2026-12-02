@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="482" viewBox="0 0 600 482" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">환불 요청을 몇 건 찾아냈을까?</title>
+  <desc id="desc">새 지시의 여섯 판정에서 실제 환불 3건은 모두 찾았다. 일반 문의 3건 중 1건은 환불로 잘못 보냈고 2건은 일반으로 분류했다.</desc>
+  <rect width="600" height="482" fill="#f8f7f1"/>
+  <rect width="8" height="482" fill="#07665c"/>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" fill="#152f39">
+    <text x="28" y="36" font-size="17" font-weight="600">CCAR-F   /   11.03</text>
+    <text x="28" y="82" font-size="31" font-weight="750">환불 요청을 몇 건 찾아냈을까?</text>
+    <text x="28" y="118" font-size="20" font-weight="600">새 지시로 여섯 문의를 분류한 결과</text>
+    <text x="243" y="165" font-size="20" font-weight="700" text-anchor="middle">환불로 분류</text>
+    <text x="465" y="165" font-size="20" font-weight="700" text-anchor="middle">일반으로 분류</text>
+    <text x="26" y="219" font-size="19" font-weight="600">실제 환불</text>
+    <text x="26" y="246" font-size="18" font-weight="600">3건</text>
+    <rect x="135" y="182" width="212" height="84" rx="9" fill="#dfefe5"/>
+    <text x="241" y="219" font-size="26" font-weight="750" text-anchor="middle">3건</text>
+    <text x="241" y="249" font-size="18" font-weight="600" text-anchor="middle">찾아냄</text>
+    <rect x="358" y="182" width="212" height="84" rx="9" fill="#f3e7d7"/>
+    <text x="464" y="219" font-size="26" font-weight="750" text-anchor="middle">0건</text>
+    <text x="464" y="249" font-size="18" font-weight="600" text-anchor="middle">미탐</text>
+    <text x="26" y="315" font-size="19" font-weight="600">실제 일반</text>
+    <text x="26" y="342" font-size="18" font-weight="600">3건</text>
+    <rect x="135" y="278" width="212" height="84" rx="9" fill="#f3e7d7"/>
+    <text x="241" y="315" font-size="26" font-weight="750" text-anchor="middle">1건</text>
+    <text x="241" y="345" font-size="18" font-weight="600" text-anchor="middle">오탐</text>
+    <rect x="358" y="278" width="212" height="84" rx="9" fill="#dfefe5"/>
+    <text x="464" y="315" font-size="26" font-weight="750" text-anchor="middle">2건</text>
+    <text x="464" y="345" font-size="18" font-weight="600" text-anchor="middle">올바른 분류</text>
+    <text x="28" y="410" font-size="20" font-weight="600">정밀도   3 / 4 = 75%</text>
+    <text x="28" y="451" font-size="20" font-weight="600">재현율   3 / 3 = 100%</text>
+  </g>
+</svg>
