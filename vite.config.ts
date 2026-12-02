@@ -3,6 +3,24 @@ import react from '@vitejs/plugin-react';
 import { readFile } from 'node:fs/promises';
 import { basename } from 'node:path';
 
+// 목차에는 원고의 첫 제목만 넣고, 본문은 선택한 단원·언어를 열 때 로드한다.
+function courseManuscripts(): Plugin {
+  return {
+    name: 'course-manuscripts',
+    enforce: 'pre',
+    async load(id) {
+      const [file, query] = id.split('?');
+      if (!file?.endsWith('.md') || !new URLSearchParams(query).has('course-manuscript')) return;
+      this.addWatchFile(file);
+      const raw = await readFile(file, 'utf8');
+      const title = /^# ([^\r\n]+)/.exec(raw)?.[1];
+      if (!title) this.error(`교재 원고에 첫 제목이 없습니다: ${file}`);
+      const body = JSON.stringify(`./${basename(file)}?raw`);
+      return `export default { title: ${JSON.stringify(title)}, load: () => import(${body}).then(m => m.default) };`;
+    },
+  };
+}
+
 // 파일의 실제 치수를 이미지가 로드되기 전에도 사용할 수 있도록 URL과 함께 내보낸다.
 function courseFigures(): Plugin {
   return {
@@ -38,7 +56,7 @@ function dropFixtureAssets(mode: string): Plugin {
 }
 
 export default defineConfig(({ mode }) => ({
-  plugins: [react(), courseFigures(), dropFixtureAssets(mode)],
+  plugins: [react(), courseManuscripts(), courseFigures(), dropFixtureAssets(mode)],
   // react-dom, 마크다운, zod(형식 검사)를 합친 기본 번들이 500kB를 조금 넘는다(gzip 약 160kB).
   build: {
     chunkSizeWarningLimit: 600,
