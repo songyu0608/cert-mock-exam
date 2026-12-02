@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="458" viewBox="0 0 600 458" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">전체가 97%인데 무엇이 달라졌을까?</title>
+  <desc id="desc">고신뢰 합계의 전체 정답률은 두 주 모두 97%다. 인쇄 영수증은 98%에서 99%로 올랐고, 손글씨 영수증은 88%에서 79%로 떨어졌다.</desc>
+  <rect width="600" height="458" fill="#f8f7f1"/>
+  <rect width="8" height="458" fill="#07665c"/>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" fill="#152f39">
+    <text x="28" y="34" font-size="17" font-weight="600">CCAR-F   /   13.05</text>
+    <text x="28" y="80" font-size="29" font-weight="750">전체가 97%인데 무엇이 달라졌을까?</text>
+    <text x="30" y="117" font-size="19" font-weight="600">고신뢰 합계액 · 원본 대조 결과</text>
+    <text x="305" y="161" font-size="20" font-weight="600">지난주</text>
+    <text x="464" y="161" font-size="20" font-weight="600">이번 주</text>
+    <rect x="28" y="177" width="544" height="56" rx="9" fill="#dfefe5"/>
+    <text x="45" y="213" font-size="21" font-weight="600">인쇄 900건</text>
+    <text x="305" y="214" font-size="25" font-weight="700">98%</text>
+    <text x="399" y="213" font-size="22" font-weight="600">→</text>
+    <text x="464" y="214" font-size="25" font-weight="700">99%</text>
+    <rect x="28" y="243" width="544" height="56" rx="9" fill="#f3e7d7"/>
+    <text x="45" y="279" font-size="21" font-weight="600">손글씨 100건</text>
+    <text x="305" y="280" font-size="25" font-weight="700">88%</text>
+    <text x="399" y="279" font-size="22" font-weight="600">→</text>
+    <text x="464" y="280" font-size="25" font-weight="700">79%</text>
+    <rect x="28" y="309" width="544" height="56" rx="9" fill="#e4edf8"/>
+    <text x="45" y="345" font-size="21" font-weight="600">전체 1,000건</text>
+    <text x="305" y="346" font-size="25" font-weight="700">97%</text>
+    <text x="399" y="345" font-size="22" font-weight="600">→</text>
+    <text x="464" y="346" font-size="25" font-weight="700">97%</text>
+    <text x="28" y="411" font-size="21" font-weight="600">인쇄 정답 +9건 · 손글씨 정답 −9건</text>
+    <text x="28" y="441" font-size="16" font-weight="600">전체 정답 수는 같아도 손글씨 오류는 12건에서 21건으로 늘었다.</text>
+  </g>
+</svg>

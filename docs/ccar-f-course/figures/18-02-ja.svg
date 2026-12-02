@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="354" viewBox="0 0 600 354" role="img" aria-labelledby="title desc" lang="ja">
+<title id="title">同じレポートで条件を一つ変える</title><desc id="desc">同じレポートでも、担当者が結果を待つかどうかで実行方法が変わる。今の承認に必要なら同期呼び出し、締め切りまで十分な余裕があれば一括処理を検討する。</desc>
+<rect width="600" height="354" rx="20" fill="#f8f7f1"/>
+<g font-family="Yu Gothic, Meiryo, sans-serif" text-anchor="middle" fill="#152f39">
+<text x="300" y="44" font-size="26" font-weight="700">同じレポートで条件を一つ変える</text>
+<rect x="36" y="62" width="528" height="47" rx="12" fill="#e1ebe6"/><text x="300" y="92" font-size="19" font-weight="700">結果を読まないと次の仕事に進めないか</text>
+<path d="M300 109v17H157v16m143-16h143v16" fill="none" stroke="#38665d" stroke-width="3"/>
+<rect x="26" y="143" width="262" height="151" rx="15" fill="#deebf1"/><rect x="312" y="143" width="262" height="151" rx="15" fill="#deede1"/>
+<text x="157" y="178" font-size="20" font-weight="700">今、結果を待っている</text><text x="443" y="178" font-size="20" font-weight="700">期限まで余裕がある</text><text x="157" y="206" font-size="16">承認担当者が待機中</text><text x="443" y="206" font-size="16">週末にまとめて検討する</text>
+<path d="M66 222h182m104 0h182" stroke="#acc4be"/>
+<text x="157" y="252" font-size="21" font-weight="700">同期呼び出し</text><text x="443" y="252" font-size="21" font-weight="700">一括処理を検討</text><text x="157" y="278" font-size="16">結果を受けて承認へ</text><text x="443" y="278" font-size="16">後で結果をまとめて確認</text>
+<text x="300" y="329" font-size="18">判断の基準は、結果が必要になる時点。</text>
+</g></svg>

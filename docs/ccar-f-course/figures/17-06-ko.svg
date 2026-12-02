@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="430" viewBox="0 0 600 430" role="img" aria-labelledby="title desc" lang="ko">
+<title id="title">발주 번호를 확정할 수 있을까?</title>
+<desc id="desc">원본에 발주 번호 칸이 없으면 미기재로 기록한다. 원본과 추출값이 다르면 바로잡고, 글자가 흐려 읽을 수 없으면 원본 위치를 표시해 확인을 요청한다.</desc>
+<rect width="600" height="430" rx="20" fill="#f8f7f1"/>
+<g fill="#152f39" text-anchor="middle" font-family="Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="300" y="45" font-size="26" font-weight="700">발주 번호를 확정할 수 있을까?</text>
+<rect x="20" y="75" width="263" height="90" rx="13" fill="#e2edf2"/><rect x="326" y="75" width="254" height="90" rx="13" fill="#dfede5"/><path d="M288 120h30m-9 -8 9 8-9 8" fill="none" stroke="#35625b" stroke-width="3"/><text x="151" y="113" font-size="19" font-weight="700">전표 A · 원본에 칸이 없음</text><text x="151" y="143" font-size="17">번호는 선택 입력</text><text x="453" y="113" font-size="19" font-weight="700">미기재로 기록</text><text x="453" y="143" font-size="17">null</text>
+<rect x="20" y="193" width="263" height="90" rx="13" fill="#e2edf2"/><rect x="326" y="193" width="254" height="90" rx="13" fill="#dfede5"/><path d="M288 238h30m-9 -8 9 8-9 8" fill="none" stroke="#35625b" stroke-width="3"/><text x="151" y="231" font-size="19" font-weight="700">전표 B · 원본 8041</text><text x="151" y="261" font-size="17">추출 결과는 8014</text><text x="453" y="231" font-size="19" font-weight="700">원본과 대조해 수정</text><text x="453" y="261" font-size="17">8041</text>
+<rect x="20" y="311" width="263" height="90" rx="13" fill="#e2edf2"/><rect x="326" y="311" width="254" height="90" rx="13" fill="#dfede5"/><path d="M288 356h30m-9 -8 9 8-9 8" fill="none" stroke="#35625b" stroke-width="3"/><text x="151" y="349" font-size="19" font-weight="700">전표 C · 원본 804?</text><text x="151" y="379" font-size="17">끝자리가 3인지 8인지 불명</text><text x="453" y="349" font-size="19" font-weight="700">사람에게 확인 요청</text><text x="453" y="379" font-size="17">해당 위치 표시</text>
+</g></svg>

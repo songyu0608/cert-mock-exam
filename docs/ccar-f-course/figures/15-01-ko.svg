@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="492" viewBox="0 0 600 492" role="img" lang="ko" aria-labelledby="title desc">
+  <title id="title">어떤 단서에서 조사를 시작할까?</title>
+  <desc id="desc">화면에 보인 未確定를 Grep으로 찾고, Read로 함수와 호출자를 확인한다. 테스트 파일 이름만 찾을 때는 Glob으로 .test.ts로 끝나는 후보를 좁힌다.</desc>
+  <rect width="600" height="492" fill="#f8f7f1"/>
+  <rect width="8" height="492" fill="#07665c"/>
+  <g font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" fill="#152f39">
+    <text x="28" y="35" font-size="17" font-weight="600">CCAR-F   /   15.01</text>
+    <text x="28" y="81" font-size="30" font-weight="750">어떤 단서에서 조사를 시작할까?</text>
+    <rect x="28" y="113" width="263" height="170" rx="9" fill="#e4edf8"/>
+    <text x="43" y="145" font-size="18" font-weight="600">단서 · 화면 문구</text>
+    <text x="43" y="184" font-size="25" font-weight="700">未確定</text>
+    <text x="43" y="226" font-size="19" font-weight="600">Grep · 본문 검색</text>
+    <text x="43" y="260" font-size="16" font-weight="600">src/refunds/label.ts</text>
+    <path d="M158 283v25l141 16" fill="none" stroke="#577570" stroke-width="2"/>
+    <rect x="309" y="113" width="263" height="170" rx="9" fill="#dfefe5"/>
+    <text x="324" y="145" font-size="18" font-weight="600">단서 · 파일 이름</text>
+    <text x="324" y="184" font-size="25" font-weight="700">**/*.test.ts</text>
+    <text x="324" y="226" font-size="19" font-weight="600">Glob · 이름 검색</text>
+    <text x="324" y="260" font-size="16" font-weight="600">src/refunds/label.test.ts</text>
+    <path d="M439 283v25l-138 16" fill="none" stroke="#577570" stroke-width="2"/>
+    <rect x="28" y="326" width="544" height="117" rx="9" fill="#e7e9e6"/>
+    <text x="45" y="360" font-size="21" font-weight="700">Read · 두 후보를 열어 확인</text>
+    <text x="45" y="396" font-size="19" font-weight="600">함수의 조건: 0과 null을 어떻게 구별하는가?</text>
+    <text x="45" y="426" font-size="19" font-weight="600">테스트의 기대값: 0円인가, 未確定인가?</text>
+    <text x="28" y="474" font-size="17" font-weight="600">호출자를 찾을 때는 공개된 두 이름을 모두 검색한다.</text>
+  </g>
+</svg>

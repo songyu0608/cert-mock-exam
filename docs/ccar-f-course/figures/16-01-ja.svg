@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="462" viewBox="0 0 600 462" role="img" aria-labelledby="title desc" lang="ja">
+<title id="title">PRを開くと誰が何を確かめるか</title>
+<desc id="desc">PRを開くと、自動検査と人によるレビューは並行して始められる。新しいコミットでは変更後のコードを再検査し、マージ条件を満たしたかを確かめる。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m1 1 7 4-7 4" fill="none" stroke="#34635f" stroke-width="1.8"/></marker></defs>
+<rect width="600" height="462" rx="20" fill="#f8f7f1"/>
+<g fill="#152f39" font-family="Yu Gothic, Meiryo, sans-serif" text-anchor="middle">
+<text x="300" y="43" font-size="25" font-weight="700">PRを開くと誰が何を確かめるか</text>
+<rect x="100" y="64" width="400" height="77" rx="14" fill="#dcebe5"/><text x="300" y="96" font-size="21" font-weight="700">変更の提案・新しいコミット</text><text x="300" y="123" font-size="16">現在のコードで二つの確認を始められる</text>
+<g stroke="#34635f" fill="none" stroke-width="3" marker-end="url(#arrow)"><path d="M300 141v17H157v25"/><path d="M300 141v17h143v25"/><path d="M157 286v22h143v21"/><path d="M443 286v22H300" marker-end="none"/></g>
+<rect x="30" y="188" width="254" height="98" rx="14" fill="#dfebf1"/><rect x="316" y="188" width="254" height="98" rx="14" fill="#e3ece2"/>
+<text x="157" y="219" font-size="21" font-weight="700">CIの自動検査</text><text x="157" y="247" font-size="17">ビルドとテストを実行</text><text x="157" y="272" font-size="16">実行結果を記録</text>
+<text x="443" y="219" font-size="21" font-weight="700">人によるレビュー</text><text x="443" y="247" font-size="17">コードと要件を照合</text><text x="443" y="272" font-size="16">承認または修正を依頼</text>
+<rect x="30" y="334" width="540" height="78" rx="14" fill="#dcebe5"/><text x="300" y="367" font-size="21" font-weight="700">チームのマージ条件を確認</text><text x="300" y="395" font-size="16">この例では必須検査の通過と担当者の承認が必要。</text><text x="300" y="441" font-size="16">修正コミットが加わったら、変更後のコードを再確認する。</text>
+</g></svg>

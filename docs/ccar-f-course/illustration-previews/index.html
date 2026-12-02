@@ -3,7 +3,7 @@
   <meta charset="utf-8" /><meta
     name="viewport"
     content="width=device-width,initial-scale=1"
-  /><title>CCAR-F · 1–12단원 삽화</title>
+  /><title>CCAR-F · 1–18단원 삽화</title>
   <style>
     * {
       box-sizing: border-box;
@@ -66,7 +66,7 @@
     }
   </style>
   <header>
-    <h1>CCAR-F · 1–12단원 삽화</h1>
+    <h1>CCAR-F · 1–18단원 삽화</h1>
     <div>
       <button lang="ko" aria-pressed="true">한국어</button>
       <button lang="ja" aria-pressed="false">日本語</button>
@@ -267,13 +267,91 @@
         hidden
       />
     </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="고신뢰 합계의 전체 정답률은 두 주 모두 97%다. 인쇄 영수증은 98%에서 99%로 올랐고, 손글씨 영수증은 88%에서 79%로 떨어졌다."
+        src="../figures/13-05-ko.svg"
+      />
+      <img
+        lang="ja"
+        alt="高確信度の合計額の全体正解率は両週とも97%。印刷の領収書は98%から99%に上がった一方、手書きは88%から79%に下がった。"
+        src="../figures/13-05-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="루트의 공통 지침은 세 파일에 적용된다. 테스트 파일용 규칙은 api/total.test.ts와 web/cart.test.ts에 적용되고 api/total.ts에는 적용되지 않는다."
+        src="../figures/14-02-ko.svg"
+      />
+      <img
+        lang="ja"
+        alt="ルートの共通指示は3ファイルに適用される。テストファイル用のルールは api/total.test.ts と web/cart.test.ts に一致し、api/total.ts には一致しない。"
+        src="../figures/14-02-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="화면에 보인 未確定를 Grep으로 찾고, Read로 함수와 호출자를 확인한다. 테스트 파일 이름만 찾을 때는 Glob으로 .test.ts로 끝나는 후보를 좁힌다."
+        src="../figures/15-01-ko.svg"
+      />
+      <img
+        lang="ja"
+        alt="画面に出た「未確定」はGrepで本文を検索し、Readで関数と呼び出し元を確認する。テストファイル名を探すときはGlobで末尾が.test.tsの候補を絞る。"
+        src="../figures/15-01-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="PR이 열리면 자동 검사와 사람의 리뷰가 병렬로 시작될 수 있다. 새 커밋에서는 바뀐 코드를 다시 검사하고 병합 조건을 충족했는지 확인한다."
+        src="../figures/16-01-ko.svg"
+      />
+      <img
+        lang="ja"
+        alt="PRを開くと、自動検査と人によるレビューは並行して始められる。新しいコミットでは変更後のコードを再検査し、マージ条件を満たしたかを確かめる。"
+        src="../figures/16-01-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="원본에 발주 번호 칸이 없으면 미기재로 기록한다. 원본과 추출값이 다르면 바로잡고, 글자가 흐려 읽을 수 없으면 원본 위치를 표시해 확인을 요청한다."
+        src="../figures/17-06-ko.svg"
+      />
+      <img
+        lang="ja"
+        alt="原本に発注番号欄がなければ未記載と記録する。原本と抽出値が違えば修正し、文字が読めなければ該当箇所を示して確認を依頼する。"
+        src="../figures/17-06-ja.svg"
+        hidden
+      />
+    </figure>
+    <figure>
+      <img
+        lang="ko"
+        alt="같은 보고서라도 담당자가 결과를 기다리는지에 따라 실행 방식이 달라진다. 지금 승인에 필요하면 동기 호출을, 마감까지 일괄 처리할 여유가 있으면 배치를 검토한다."
+        src="../figures/18-02-ko.svg"
+      />
+      <img
+        lang="ja"
+        alt="同じレポートでも、担当者が結果を待つかどうかで実行方法が変わる。今の承認に必要なら同期呼び出し、締め切りまで十分な余裕があれば一括処理を検討する。"
+        src="../figures/18-02-ja.svg"
+        hidden
+      />
+    </figure>
   </main>
   <script>
     for (const btn of document.querySelectorAll('button'))
       btn.onclick = () => {
         document.documentElement.lang = btn.lang;
         document.querySelector('h1').textContent =
-          btn.lang === 'ko' ? 'CCAR-F · 1–12단원 삽화' : 'CCAR-F · 第1〜12章の図解';
+          btn.lang === 'ko' ? 'CCAR-F · 1–18단원 삽화' : 'CCAR-F · 第1〜18章の図解';
         document.querySelectorAll('img').forEach((img) => (img.hidden = img.lang !== btn.lang));
         document
           .querySelectorAll('button')

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="492" viewBox="0 0 600 492" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">どの手掛かりから調べる？</title>
+  <desc id="desc">画面に出た「未確定」はGrepで本文を検索し、Readで関数と呼び出し元を確認する。テストファイル名を探すときはGlobで末尾が.test.tsの候補を絞る。</desc>
+  <rect width="600" height="492" fill="#f8f7f1"/>
+  <rect width="8" height="492" fill="#07665c"/>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" fill="#152f39">
+    <text x="28" y="35" font-size="17" font-weight="600">CCAR-F   /   15.01</text>
+    <text x="28" y="81" font-size="30" font-weight="750">どの手掛かりから調べる？</text>
+    <rect x="28" y="113" width="263" height="170" rx="9" fill="#e4edf8"/>
+    <text x="43" y="145" font-size="18" font-weight="600">手掛かり · 画面の文言</text>
+    <text x="43" y="184" font-size="25" font-weight="700">未確定</text>
+    <text x="43" y="226" font-size="19" font-weight="600">Grep · 本文を検索</text>
+    <text x="43" y="260" font-size="16" font-weight="600">src/refunds/label.ts</text>
+    <path d="M158 283v25l141 16" fill="none" stroke="#577570" stroke-width="2"/>
+    <rect x="309" y="113" width="263" height="170" rx="9" fill="#dfefe5"/>
+    <text x="324" y="145" font-size="18" font-weight="600">手掛かり · ファイル名</text>
+    <text x="324" y="184" font-size="25" font-weight="700">**/*.test.ts</text>
+    <text x="324" y="226" font-size="19" font-weight="600">Glob · 名前を検索</text>
+    <text x="324" y="260" font-size="16" font-weight="600">src/refunds/label.test.ts</text>
+    <path d="M439 283v25l-138 16" fill="none" stroke="#577570" stroke-width="2"/>
+    <rect x="28" y="326" width="544" height="117" rx="9" fill="#e7e9e6"/>
+    <text x="45" y="360" font-size="21" font-weight="700">Read · 両方の候補を開いて確かめる</text>
+    <text x="45" y="396" font-size="19" font-weight="600">関数の条件：0とnullをどう区別するか</text>
+    <text x="45" y="426" font-size="19" font-weight="600">テストの期待値：0円か、未確定か</text>
+    <text x="28" y="474" font-size="17" font-weight="600">呼び出し元を探すときは、両方の公開名で検索する。</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="458" viewBox="0 0 600 458" role="img" lang="ja" aria-labelledby="title desc">
+  <title id="title">全体は97%。何が変わった？</title>
+  <desc id="desc">高確信度の合計額の全体正解率は両週とも97%。印刷の領収書は98%から99%に上がった一方、手書きは88%から79%に下がった。</desc>
+  <rect width="600" height="458" fill="#f8f7f1"/>
+  <rect width="8" height="458" fill="#07665c"/>
+  <g font-family="'Noto Sans JP', 'Yu Gothic', sans-serif" fill="#152f39">
+    <text x="28" y="34" font-size="17" font-weight="600">CCAR-F   /   13.05</text>
+    <text x="28" y="80" font-size="29" font-weight="750">全体は97%。何が変わった？</text>
+    <text x="30" y="117" font-size="19" font-weight="600">高確信度の合計額 · 原本との照合結果</text>
+    <text x="305" y="161" font-size="20" font-weight="600">先週</text>
+    <text x="464" y="161" font-size="20" font-weight="600">今週</text>
+    <rect x="28" y="177" width="544" height="56" rx="9" fill="#dfefe5"/>
+    <text x="45" y="213" font-size="21" font-weight="600">印刷 900件</text>
+    <text x="305" y="214" font-size="25" font-weight="700">98%</text>
+    <text x="399" y="213" font-size="22" font-weight="600">→</text>
+    <text x="464" y="214" font-size="25" font-weight="700">99%</text>
+    <rect x="28" y="243" width="544" height="56" rx="9" fill="#f3e7d7"/>
+    <text x="45" y="279" font-size="21" font-weight="600">手書き 100件</text>
+    <text x="305" y="280" font-size="25" font-weight="700">88%</text>
+    <text x="399" y="279" font-size="22" font-weight="600">→</text>
+    <text x="464" y="280" font-size="25" font-weight="700">79%</text>
+    <rect x="28" y="309" width="544" height="56" rx="9" fill="#e4edf8"/>
+    <text x="45" y="345" font-size="21" font-weight="600">全体 1,000件</text>
+    <text x="305" y="346" font-size="25" font-weight="700">97%</text>
+    <text x="399" y="345" font-size="22" font-weight="600">→</text>
+    <text x="464" y="346" font-size="25" font-weight="700">97%</text>
+    <text x="28" y="411" font-size="21" font-weight="600">正解数は印刷で9件増、手書きで9件減。</text>
+    <text x="28" y="441" font-size="16" font-weight="600">全体の正解数は同じでも、手書きの誤りは12件から21件に増えた。</text>
+  </g>
+</svg>
