@@ -184,7 +184,9 @@ function CourseReader({
     return (
       <p lang={lang} role="alert">
         {lang === 'ja' ? '本文を読み込めませんでした。' : '본문을 불러오지 못했습니다.'}{' '}
-        <a href={location.href}>{lang === 'ja' ? '再読み込み' : '다시 불러오기'}</a>
+        <button className="btn sm" type="button" onClick={() => window.location.reload()}>
+          {lang === 'ja' ? '再読み込み' : '다시 불러오기'}
+        </button>
       </p>
     );
   if (raw === undefined)
