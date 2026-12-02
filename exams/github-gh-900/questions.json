@@ -897,30 +897,30 @@
   {
     "id": "gh900-0030",
     "domain": "3.2",
-    "stem": "버그 신고 이슈가 매번 재현 단계 없이 등록됩니다. 신고자가 정해진 항목을 채우도록 하려면 어떻게 해야 합니까?",
+    "stem": "공개 저장소의 웹 버그 신고 양식에 재현 단계를 적는 입력란(textarea)이 있습니다. 신고자가 이 칸을 비워 두면 양식을 제출할 수 없도록 하려면 무엇을 설정해야 합니까?",
     "origin": "claude",
     "type": "single",
     "shuffle": true,
     "options": [
       {
-        "text": "버그 신고용 이슈 양식을 추가한다",
+        "text": "validations 아래에 required: true를 지정한다",
         "correct": true,
-        "why": "이슈 템플릿·이슈 양식을 .github/ISSUE_TEMPLATE에 두면 새 이슈 작성 시 정해진 항목이 미리 채워지거나 필수 입력이 됩니다."
+        "why": "공개 저장소의 textarea는 required의 기본값이 false입니다. 해당 필드의 validations 아래에 required: true를 지정하면 빈 채로 제출할 수 없습니다."
       },
       {
-        "text": "README에 '재현 단계를 적어 주세요'라고만 쓴다",
+        "text": "재현 단계 필드의 label에 필수 항목이라는 표시를 붙인다",
         "correct": false,
-        "why": "README 안내는 강제력이 없고 이슈 작성 화면에 표시되지 않습니다."
+        "why": "label은 입력란의 이름입니다. 이름에 필수라고 표시해도 빈 응답을 제출할 수 있습니다."
       },
       {
-        "text": "CODEOWNERS에 버그 담당자를 지정한다",
+        "text": "재현 단계 필드의 placeholder에 작성 예시를 표시한다",
         "correct": false,
-        "why": "CODEOWNERS는 PR 리뷰어 지정용으로 이슈 내용과 무관합니다."
+        "why": "placeholder는 입력 전에 보이는 힌트입니다. 사용자가 내용을 입력했는지 검사하지 않습니다."
       },
       {
-        "text": "이슈 기능을 끄고 이메일로만 받는다",
+        "text": "재현 단계 필드의 description에 반드시 작성하라는 안내를 넣는다",
         "correct": false,
-        "why": "추적성과 협업을 잃는 방법입니다."
+        "why": "description은 작성 방법을 설명합니다. 안내 문구만으로는 제출을 제한할 수 없습니다."
       }
     ]
   },
@@ -4610,21 +4610,21 @@
   {
     "id": "gh900-0150",
     "domain": "3.2",
-    "stem": "관리자가 버그 신고 시 '버전'과 '재현 단계'를 필수 입력으로 받고, 양식 없이 빈 이슈를 만드는 것은 막으려 합니다. 가장 적절한 구성은 무엇입니까?",
+    "stem": "공개 저장소에서 Read 권한인 사용자가 웹의 새 이슈 화면으로 버그를 신고합니다. 관리자는 빈 이슈 선택지를 숨기고, 버그 신고 양식에서 버전과 재현 단계를 모두 입력해야 제출할 수 있게 하려 합니다. 어떤 구성이 두 조건을 충족합니까?",
     "origin": "claude",
     "note": "config.yml의 blank_issues_enabled 같은 설정 키는 가이드에 없는 세부 내용입니다.",
     "type": "single",
     "shuffle": true,
     "options": [
       {
-        "text": "필수 항목이 있는 이슈 양식과 빈 이슈 차단을 설정한다",
+        "text": "두 필드를 필수로 설정하고 빈 이슈 선택지를 숨긴다",
         "correct": true,
-        "why": "이슈 양식은 필드별 필수 여부를 지정할 수 있고, config.yml로 빈 이슈 생성을 막을 수 있습니다."
+        "why": "버전(input)과 재현 단계(textarea) 각각에 required: true를 validations 아래 지정합니다. .github/ISSUE_TEMPLATE/config.yml에 blank_issues_enabled: false를 설정하면 Read·Triage 사용자에게는 구성된 템플릿만 보입니다. Write 이상 사용자는 여전히 빈 이슈를 선택할 수 있습니다."
       },
       {
         "text": "Markdown 이슈 템플릿에 필수 항목을 쓰고 빈 이슈를 차단한다",
         "correct": false,
-        "why": "빈 이슈는 차단할 수 있어도 Markdown 템플릿은 필드별 필수 입력을 검증하지 않습니다."
+        "why": "Read 사용자에게 빈 이슈 선택지를 숨길 수는 있지만, Markdown 템플릿에 적은 항목은 비어 있어도 제출할 수 있습니다."
       },
       {
         "text": "이슈 양식의 필드를 필수로 설정하고 빈 이슈도 허용한다",
@@ -4634,7 +4634,7 @@
       {
         "text": "빈 이슈를 차단하고 선택 항목으로만 구성한 이슈 양식을 제공한다",
         "correct": false,
-        "why": "양식 선택은 강제되지만 버전과 재현 단계는 비워 둘 수 있습니다."
+        "why": "이 사용자는 템플릿을 선택해야 하지만, 버전과 재현 단계가 선택 입력이면 두 칸을 비워도 양식을 제출할 수 있습니다."
       }
     ]
   },
