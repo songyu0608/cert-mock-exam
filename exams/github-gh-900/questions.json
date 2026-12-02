@@ -987,7 +987,7 @@
   {
     "id": "gh900-0033",
     "domain": "3.4",
-    "stem": "마케팅팀이 리포지토리의 HTML·CSS 파일로 제품 소개용 정적 웹사이트를 무료로 게시하려 합니다. 가장 적합한 기능은 무엇입니까?",
+    "stem": "GitHub Free를 쓰는 마케팅팀이 공개 저장소의 HTML·CSS 파일로 제품 소개용 정적 웹사이트를 게시하려 합니다. 어떤 GitHub 기능이 적합합니까?",
     "origin": "claude",
     "type": "single",
     "shuffle": true,
@@ -995,7 +995,7 @@
       {
         "text": "GitHub Pages",
         "correct": true,
-        "why": "GitHub Pages는 리포지토리의 HTML·CSS·JavaScript 파일을 정적 웹사이트로 호스팅합니다."
+        "why": "GitHub Free에서는 공개 저장소의 HTML·CSS·JavaScript 파일을 GitHub Pages로 게시할 수 있습니다."
       },
       {
         "text": "GitHub Wiki",
@@ -2054,7 +2054,7 @@
   {
     "id": "gh900-0068",
     "domain": "1.3",
-    "stem": "빌드 결과물 폴더와 로컬 환경 설정 파일이 실수로 커밋되지 않도록 하려 합니다. 무엇을 사용해야 합니까?",
+    "stem": "빌드 결과물과 로컬 설정 파일은 아직 Git이 추적하지 않습니다. 팀원들이 git add .을 실행해도 이 파일들이 스테이징되지 않도록 저장소에 어떤 규칙을 두어야 합니까?",
     "origin": "claude",
     "type": "single",
     "shuffle": true,
@@ -2062,7 +2062,7 @@
       {
         "text": ".gitignore에 경로 패턴을 추가한다",
         "correct": true,
-        "why": ".gitignore에 지정한 패턴의 파일은 Git이 추적하지 않습니다. 이미 추적 중인 파일은 별도로 추적을 해제해야 합니다."
+        "why": "저장소의 .gitignore에 파일이나 폴더 패턴을 적으면 일반적인 git add에서 일치하는 미추적 파일을 제외합니다. 이미 추적 중인 파일에는 이 규칙이 소급 적용되지 않습니다."
       },
       {
         "text": "CODEOWNERS 파일에 해당 폴더를 적는다",
@@ -2386,30 +2386,30 @@
   {
     "id": "gh900-0078",
     "domain": "1.7",
-    "stem": "개발자가 로컬 PC에서 커밋 전에 변경된 줄을 시각적으로 비교하고, 클릭으로 브랜치를 전환하고 싶어 합니다. 가장 적합한 도구는 무엇입니까?",
+    "stem": "민지는 Windows 노트북에 복제한 저장소에서 커밋 전 변경을 GUI로 비교하려 합니다. 준호는 브라우저만 쓸 수 있는 PC에서 같은 프로젝트의 의존성을 설치하고 테스트하려 합니다. 두 사람에게 순서대로 어떤 도구가 적합합니까?",
     "origin": "claude",
     "type": "single",
     "shuffle": true,
     "options": [
       {
-        "text": "GitHub Desktop",
+        "text": "GitHub Desktop / GitHub Codespaces",
         "correct": true,
-        "why": "GitHub Desktop은 로컬 리포지토리의 변경 사항(diff) 확인, 커밋, 브랜치 전환을 GUI로 제공합니다."
+        "why": "Desktop은 로컬 작업 사본의 변경을 비교합니다. Codespaces는 브라우저에서 터미널을 열고 의존성을 설치하거나 테스트할 수 있는 원격 개발 환경을 제공합니다."
       },
       {
-        "text": "GitHub Mobile",
+        "text": "GitHub Desktop / github.dev",
         "correct": false,
-        "why": "Mobile은 로컬 리포지토리를 다루지 않습니다."
+        "why": "민지에게는 적합합니다. github.dev에서는 파일을 편집할 수 있지만 의존성을 설치하고 테스트할 터미널은 제공하지 않습니다."
       },
       {
-        "text": "GitHub Pages",
+        "text": "GitHub Codespaces / GitHub Desktop",
         "correct": false,
-        "why": "Pages는 웹사이트 호스팅입니다."
+        "why": "Codespaces는 노트북의 기존 작업 사본과 별도의 환경입니다. Desktop은 준호의 브라우저 안에서 실행하는 도구가 아닙니다."
       },
       {
-        "text": "github.dev",
+        "text": "github.dev / GitHub Codespaces",
         "correct": false,
-        "why": "github.dev는 브라우저에서 GitHub의 리포지토리를 편집하는 도구로, 로컬 PC의 리포지토리를 다루지 않습니다."
+        "why": "준호에게는 적합합니다. github.dev에서 저장소를 열어도 민지의 노트북에만 있는 미커밋 변경은 보이지 않습니다."
       }
     ]
   },
@@ -3926,30 +3926,30 @@
   {
     "id": "gh900-0128",
     "domain": "1.3",
-    "stem": "스테이징 영역(staging area)의 역할로 옳은 것은 무엇입니까?",
+    "stem": "README.md의 첫 문단을 수정하고 git add README.md를 실행했습니다. 이어서 같은 파일의 둘째 문단도 수정했습니다. 다시 스테이징하지 않고 git commit -m \"문서 수정\"을 실행하면 두 변경은 어떻게 됩니까?",
     "origin": "claude",
     "type": "single",
     "shuffle": true,
     "options": [
       {
-        "text": "다음 커밋에 넣을 변경을 준비하는 영역",
+        "text": "첫 문단만 커밋되고 둘째 문단 수정은 작업 폴더에 남는다",
         "correct": true,
-        "why": "git add로 선택한 변경만 스테이징 영역에 올리고, git commit은 그 내용을 기록합니다. 관련 변경끼리 나눠 커밋할 수 있습니다."
+        "why": "git add는 실행 시점의 파일 내용을 스테이징합니다. 이후의 수정은 다시 추가하기 전까지 일반 git commit에 포함되지 않습니다."
       },
       {
-        "text": "원격 리포지토리의 다른 이름",
+        "text": "두 문단 모두 커밋되고 작업 폴더에는 수정 사항이 남지 않는다",
         "correct": false,
-        "why": "원격은 origin 등 별도 개념입니다."
+        "why": "파일이 한 번 스테이징되어도 나중의 편집이 스테이징 영역에 자동 반영되지는 않습니다."
       },
       {
-        "text": "삭제된 파일을 영구 보관하는 휴지통",
+        "text": "둘째 문단만 커밋되고 첫 문단 수정은 다음 커밋을 위해 남는다",
         "correct": false,
-        "why": "휴지통 기능이 아닙니다."
+        "why": "커밋은 가장 최근에 편집한 문단이 아니라 스테이징해 둔 파일 내용을 기록합니다."
       },
       {
-        "text": "GitHub Pages 사이트를 미리 보는 공간",
+        "text": "두 문단이 모두 스테이징될 때까지 Git이 커밋을 보류한다",
         "correct": false,
-        "why": "Pages와 무관합니다."
+        "why": "한 파일에 스테이징된 변경과 스테이징되지 않은 변경이 함께 있어도 커밋할 수 있습니다."
       }
     ]
   },
@@ -4731,30 +4731,30 @@
   {
     "id": "gh900-0154",
     "domain": "3.4",
-    "stem": "GitHub Pages로 호스팅하기에 적합하지 않은 것은 무엇입니까?",
+    "stem": "GitHub Team 플랜을 쓰는 조직이 비공개 저장소의 사내 매뉴얼을 GitHub Pages 프로젝트 사이트로 게시하려 합니다. 저장소 읽기 권한이 있는 직원만 매뉴얼을 봐야 합니다. 게시 전에 어떤 점을 확인해야 합니까?",
     "origin": "claude",
     "type": "single",
     "shuffle": true,
     "options": [
       {
-        "text": "PHP를 실행하는 데이터베이스 조회 서비스",
+        "text": "이 플랜에서 게시한 Pages 사이트는 인터넷에 공개된다",
         "correct": true,
-        "why": "Pages는 정적 파일(HTML·CSS·JS)만 제공하므로 서버 측 코드 실행이나 데이터베이스가 필요한 앱은 호스팅할 수 없습니다."
+        "why": "GitHub Team은 비공개 저장소에서 Pages를 게시할 수 있지만 게시 사이트는 공개됩니다. 조직이 프로젝트 사이트 자체를 비공개로 게시하려면 GitHub Enterprise Cloud가 필요합니다."
       },
       {
-        "text": "프로젝트 문서 사이트",
+        "text": "게시 사이트도 원본 저장소의 읽기 권한을 그대로 상속한다",
         "correct": false,
-        "why": "문서 사이트는 대표적인 Pages 용도입니다."
+        "why": "저장소를 비공개로 설정하면 원본 파일에 대한 접근이 제한됩니다. Team 플랜의 Pages 사이트에는 같은 제한이 적용되지 않습니다."
       },
       {
-        "text": "개인 포트폴리오 정적 사이트",
+        "text": "조직 소유의 저장소라면 게시 사이트는 조직 멤버에게만 열린다",
         "correct": false,
-        "why": "정적 포트폴리오는 적합합니다."
+        "why": "조직 소유라는 조건만으로 방문자가 조직 멤버인지 확인하는 접근 제어가 생기지 않습니다."
       },
       {
-        "text": "Jekyll로 생성한 블로그",
+        "text": "게시 브랜치에 보호 규칙을 설정하면 승인된 직원만 열람한다",
         "correct": false,
-        "why": "Jekyll 등 정적 사이트 생성기 결과물은 Pages로 게시할 수 있습니다."
+        "why": "브랜치 보호 규칙은 변경과 병합을 제어합니다. 게시된 사이트의 방문자 권한은 제어하지 않습니다."
       }
     ]
   },
@@ -4777,31 +4777,30 @@
   {
     "id": "gh900-0156",
     "domain": "4.1",
-    "stem": "매일 새벽 2시에 보고서를 생성하는 워크플로와, 필요할 때 사람이 Actions 탭에서 버튼으로 실행하는 워크플로를 만들려 합니다. 각각 어떤 트리거를 사용합니까?",
+    "stem": "감사팀은 코드 변경이 없는 날에도 매일 보고서가 필요합니다. 오류를 수정한 날에는 담당자가 Actions 화면에서 직접 보고서를 다시 만들 수 있어야 합니다. GitHub Actions를 어떻게 구성하는 것이 적합합니까?",
     "origin": "claude",
-    "note": "트리거 이벤트 이름(schedule, workflow_dispatch 등)은 GitHub Actions 문서의 세부 내용입니다.",
     "type": "single",
     "shuffle": true,
     "options": [
       {
-        "text": "schedule과 workflow_dispatch",
+        "text": "매일 예약 실행하고 필요할 때 수동으로도 실행한다",
         "correct": true,
-        "why": "schedule은 cron 표현식으로 정기 실행하고, workflow_dispatch는 수동 실행을 허용합니다."
+        "why": "예약 이벤트(schedule)는 새 커밋 없이 실행됩니다. 수동 이벤트(workflow_dispatch)도 허용하면 담당자가 Actions 화면에서 같은 워크플로를 실행할 수 있습니다."
       },
       {
-        "text": "workflow_dispatch와 schedule",
+        "text": "기본 브랜치에 푸시할 때 실행하고 필요할 때 수동으로도 실행한다",
         "correct": false,
-        "why": "수동 실행과 예약 실행의 순서가 뒤바뀌었습니다."
+        "why": "수동 실행은 가능하지만 푸시가 없는 날의 정기 보고서가 빠집니다."
       },
       {
-        "text": "workflow_run과 repository_dispatch",
+        "text": "매일 예약 실행하고 추가 보고서는 새 태그를 푸시할 때만 만든다",
         "correct": false,
-        "why": "워크플로 실행 이벤트와 외부 요청 이벤트이며 정기 일정과 Actions 화면의 수동 실행에 대응하지 않습니다."
+        "why": "태그를 만들면 추가 실행은 가능하지만 담당자가 Actions 화면에서 직접 실행하는 방식이 아닙니다."
       },
       {
-        "text": "push와 workflow_dispatch",
+        "text": "PR이 열릴 때 실행하고 추가 보고서는 병합 시점에 만든다",
         "correct": false,
-        "why": "두 번째 트리거만 맞습니다. push는 정해진 시각에 발생하는 이벤트가 아닙니다."
+        "why": "PR이 없는 날의 정기 실행을 보장할 수 없고 보고서를 다시 만들 때도 PR 활동이 필요합니다."
       }
     ]
   },
@@ -4904,31 +4903,30 @@
   {
     "id": "gh900-0160",
     "domain": "4.4",
-    "stem": "새 Codespace의 개발 컨테이너를 처음 만든 뒤 npm install을 한 번 실행하고, 같은 컨테이너를 중지했다 다시 시작할 때는 생략하려 합니다. devcontainer.json에서 어느 설정에 명령을 넣습니까?",
+    "stem": "개발자가 어제 쓰던 Codespace를 다시 시작하자 이미 설치한 의존성을 또 설치하느라 시간이 걸렸습니다. 팀은 새 개발 컨테이너를 만들 때마다 의존성을 준비하고, 기존 컨테이너를 재개할 때는 설치를 건너뛰려 합니다. 설치 명령을 언제 실행하도록 구성해야 합니까?",
     "origin": "claude",
-    "note": "postCreateCommand 같은 개별 속성 이름은 Dev Containers 명세의 세부 내용입니다.",
     "type": "single",
     "shuffle": true,
     "options": [
       {
-        "text": "postCreateCommand",
+        "text": "컨테이너를 생성한 뒤 초기화할 때 실행한다",
         "correct": true,
-        "why": "postCreateCommand는 컨테이너 생성 후 한 번 실행할 명령을 지정해 의존성 설치 등을 자동화합니다."
+        "why": "devcontainer.json의 postCreateCommand에 설치 명령을 두면 새 컨테이너를 구성할 때 실행됩니다. 같은 컨테이너를 중지했다가 재개할 때는 이 단계가 반복되지 않습니다."
       },
       {
-        "text": "postStartCommand",
+        "text": "컨테이너를 시작할 때마다 서비스를 띄우기 전에 실행한다",
         "correct": false,
-        "why": "컨테이너를 시작할 때마다 실행됩니다. 첫 생성 후 한 번 초기화하는 용도에는 postCreateCommand가 맞습니다."
+        "why": "시작 단계(postStartCommand)는 기존 컨테이너를 중지했다가 재개할 때도 실행됩니다."
       },
       {
-        "text": "forwardPorts",
+        "text": "편집기가 실행 중인 컨테이너에 연결될 때 실행한다",
         "correct": false,
-        "why": "애플리케이션 포트를 전달하는 설정입니다."
+        "why": "연결 단계(postAttachCommand)에 두면 개발자가 기존 환경에 다시 연결할 때도 설치가 반복됩니다."
       },
       {
-        "text": "customizations.vscode.extensions",
+        "text": "터미널에서 개발용 셸을 새로 열 때마다 실행한다",
         "correct": false,
-        "why": "편집기 확장을 지정하는 설정이며 프로젝트 의존성 설치 명령을 실행하지 않습니다."
+        "why": "한 컨테이너에서도 터미널을 여러 번 열 수 있으므로 설치가 반복됩니다."
       }
     ]
   },
@@ -5056,30 +5054,30 @@
   {
     "id": "gh900-0165",
     "domain": "5.2",
-    "stem": "Projects에서 같은 데이터를 팀별·우선순위별로 다르게 보고 싶습니다. 가장 적절한 방법은 무엇입니까?",
+    "stem": "기획팀이 담당 저장소가 정해지지 않은 아이디어를 GitHub Projects의 보드와 테이블에서 함께 검토합니다. 채택되면 같은 프로젝트 항목을 담당 저장소의 이슈로 만들어야 합니다. 어떤 흐름이 적합합니까?",
     "origin": "claude",
     "type": "single",
     "shuffle": true,
     "options": [
       {
-        "text": "같은 프로젝트에 용도별 뷰를 저장한다",
+        "text": "같은 프로젝트의 두 뷰에서 초안 이슈를 보고, 채택되면 저장소를 골라 이슈로 변환한다",
         "correct": true,
-        "why": "Projects는 같은 항목에 대해 레이아웃·필터·정렬·그룹이 다른 여러 뷰를 저장할 수 있습니다."
+        "why": "초안 이슈는 저장소를 지정하기 전에 프로젝트에 추가할 수 있습니다. 보드와 테이블은 같은 항목을 보여 주며, Convert to issue에서 대상 저장소를 지정할 수 있습니다."
       },
       {
-        "text": "팀마다 프로젝트를 복제해 데이터를 따로 관리한다",
+        "text": "같은 프로젝트의 두 뷰에서 초안 이슈를 보고, 채택되면 상태 필드를 Done으로 바꾼다",
         "correct": false,
-        "why": "복제하면 데이터가 분산되어 동기화 문제가 생깁니다."
+        "why": "뷰를 공유하는 방식은 맞지만 상태 필드를 바꾸는 것만으로 저장소에 이슈가 생성되지는 않습니다."
       },
       {
-        "text": "이슈마다 README를 만든다",
+        "text": "보드와 테이블에 각각 초안 이슈를 만들고, 채택되면 제목을 같게 해 두 항목을 연결한다",
         "correct": false,
-        "why": "관련 없는 방법입니다."
+        "why": "제목이 같아도 별개의 항목입니다. 제목을 맞추는 작업으로 저장소 이슈가 생성되거나 두 항목이 연결되지 않습니다."
       },
       {
-        "text": "프로젝트를 Wiki로 변환한다",
+        "text": "임시 저장소에 이슈를 먼저 만들고, 채택되면 뷰의 저장소 필터를 담당 저장소로 바꾼다",
         "correct": false,
-        "why": "Wiki 변환 기능은 없습니다."
+        "why": "처음부터 저장소를 정해야 하며, 뷰 필터는 표시할 항목을 고를 뿐 이슈가 속한 저장소를 변경하지 않습니다."
       }
     ]
   },
