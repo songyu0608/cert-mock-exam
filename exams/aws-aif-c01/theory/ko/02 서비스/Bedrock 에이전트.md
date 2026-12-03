@@ -11,6 +11,8 @@ tags: [서비스, 분류/Bedrock]
 > [!summary] 한 줄 정의
 > LLM이 요청을 **스스로 여러 단계로 나누고 도구(API·Lambda)와 지식 기반을 호출**해 작업을 끝까지 수행하게 하는 기능
 
+이 노트의 작업 그룹은 Bedrock Agents Classic의 기능이다. 기존 고객은 계속 사용할 수 있고, 신규 구축에는 AWS가 AgentCore를 안내한다. [AWS 제공 범위 안내](https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/)
+
 ## 시험 트리거
 | 문제 속 표현 | 정답 |
 |---|---|

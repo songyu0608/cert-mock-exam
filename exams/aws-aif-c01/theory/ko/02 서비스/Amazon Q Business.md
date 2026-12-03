@@ -11,6 +11,8 @@ tags: [서비스, 분류/Q]
 > [!summary] 한 줄 정의
 > **조직 데이터**(문서, 위키, 앱)를 바탕으로 직원 질문에 답하고 작업을 돕는 생성형 AI 업무 도우미. Q Apps로 노코드 앱도 만든다
 
+기존 고객용 서비스다. 신규 구축에는 AWS가 Amazon Quick을 안내한다. [AWS 제공 범위 안내](https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/)
+
 ## 시험 트리거
 | 문제 속 표현 | 정답 |
 |---|---|
