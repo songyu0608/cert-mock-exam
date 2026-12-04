@@ -11,6 +11,8 @@ tags: [서비스, 분류/SageMaker]
 > [!summary] 한 줄 정의
 > 사람 작업자를 관리해 훈련 데이터에 레이블을 붙이는 관리형 데이터 레이블링 서비스
 
+기존 고객의 레이블링 기능이다. 신규 고객 접수는 종료되었다. [AWS 제공 범위 안내](https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/)
+
 ## 시험 트리거
 - "대량의 이미지·텍스트에 레이블을 붙여야 한다"
 - "RLHF를 위해 사람이 모델 응답의 순위를 매겨야 한다"

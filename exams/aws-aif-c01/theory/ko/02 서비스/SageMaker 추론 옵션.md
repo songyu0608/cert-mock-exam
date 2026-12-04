@@ -29,7 +29,7 @@ tags: [서비스, 분류/SageMaker]
 | 비교 대상 | 차이 |
 |---|---|
 | [[SageMaker Neo]] | 엣지 배포용 최적화 |
-| [[Amazon Bedrock]] 배치 | Bedrock에도 배치 추론(50% 저렴)이 있음 |
+| [[Amazon Bedrock]] 배치 | Bedrock도 지원 모델에 대해 배치 추론 제공. 할인 단가는 모델별 확인 |
 
 ## 관련
 - 비교: [[비교 - 배포 전략과 추론 옵션]]
