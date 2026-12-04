@@ -35,7 +35,14 @@ export function TheoryView({ exam, theory, note }: { exam: Exam; theory: Theory;
   const [query, setQuery] = useState('');
   const [navOpen, setNavOpen] = useState(false);
 
-  const index = useMemo(() => new Map(notes?.map((n) => [n.name.toLowerCase(), n])), [notes]);
+  const index = useMemo(() => {
+    const names = new Map(notes?.map((n) => [n.name.toLowerCase(), n]));
+    for (const [previous, current] of Object.entries(theory.renamedNotes ?? {})) {
+      const target = names.get(current.toLowerCase());
+      if (target) names.set(previous.toLowerCase(), target);
+    }
+    return names;
+  }, [notes, theory.renamedNotes]);
   const isContents = isStudyNote && !note;
   const current = isContents ? undefined : index.get((note ?? theory.home).toLowerCase());
   useEffect(() => {

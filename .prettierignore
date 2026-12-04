@@ -6,6 +6,7 @@ exams/**/questions.json
 exams/*/guides/
 # 이론 노트는 사용자가 만든 Obsidian 보관함 원본이라 손대지 않는다
 exams/*/theory/
+exams/anthropic-ccar-p/archive/lectures-ko/
 # 강의 스크립트 원문·번역은 줄바꿈까지 원본 그대로 둔다
 exams/*/scripts/
 # 슬라이드 사본은 claude.ai 아티팩트 원본 형식 그대로 둔다

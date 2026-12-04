@@ -979,3 +979,46 @@ test('다크 모드 버튼: 저장소에 쓰지 못해도 버튼과 화면이 �
   await other.getByRole('button', { name: '어두운 화면으로 바꾸기' }).click();
   await expect(exam.locator('html')).toHaveAttribute('data-theme', 'dark');
 });
+
+test('CCAR-P 개정판 목차와 이전 판 링크로 같은 주제의 정리노트를 읽는다', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('navigation', { name: '화면' }).getByRole('link', { name: '노트' }).click();
+  await page.getByRole('link', { name: /CCAR-P 정리노트/ }).click();
+  const contents = page.getByRole('navigation', { name: '정리노트 목차' });
+  const entries = contents.locator('li a');
+  await expect(entries).toHaveCount(99);
+  const ids = (await entries.allTextContents()).map((name) => Number(name.split(' ')[0]));
+  expect(ids).toEqual(Array.from({ length: 103 }, (_, i) => i + 1).filter((n) => n < 44 || n > 47));
+  await expect(contents.locator('summary')).toHaveCount(12);
+  await expect(contents.locator('summary').nth(6)).toContainText('섹션 7·8. 제목과 경계 미제공');
+  await expect(contents.locator('summary').nth(9)).toContainText('섹션 11. 제목 미제공');
+
+  const toc = page.getByRole('link', { name: 'CCAR-P 정리노트 목차' });
+  const pager = page.getByRole('navigation', { name: '정리노트 이동' });
+  await contents.getByRole('link', { name: /^01 / }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('01 과정 안내와 학습 방법');
+  await expect(pager.locator('[rel=prev]')).toHaveCount(0);
+  await toc.click();
+  await contents.getByRole('searchbox').fill('분산 호출');
+  await contents.getByRole('link', { name: /^43 / }).click();
+  await pager.locator('[rel=next]').click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/^48 실습/);
+  await expect(page.locator('.theory-props')).toContainText('실습');
+  await toc.click();
+  await contents.getByRole('searchbox').fill('시험 요약표');
+  await contents.getByRole('link', { name: /^94 / }).click();
+  await expect(page.locator('.theory-note')).toContainText('PDF 파일이 없어');
+  await toc.click();
+  await contents.getByRole('searchbox').fill('하이브리드 검색');
+  await contents.getByRole('link', { name: /^103 / }).click();
+  await expect(pager.locator('[rel=next]')).toHaveCount(0);
+  await expect(pager.locator('[rel=prev]')).toContainText('102 ');
+
+  const base = '/theory/anthropic-ccar-p/lectures-ko/';
+  await page.goto(base + encodeURIComponent('04 모델이 보는 것 - 토큰, 컨텍스트, 요청 하나'));
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/^99 .*한 요청과 토큰/);
+  await pager.locator('[rel=next]').click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/^100 .*백분위수/);
+  await page.goto(base + encodeURIComponent('08 백분위수, 노이즈, 표본 크기'));
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/^100 .*백분위수/);
+});
