@@ -21,6 +21,8 @@ Claude Code와 Codex가 함께 작업하며, **한쪽이 구현하면 다른 쪽
 | [1차 리팩토링 계획](docs/Refactoring/1차-리팩토링.md)      | 작업 단계·범위·완료 기준                              |
 | [1차 리팩토링 결과](docs/Refactoring/1차-리팩토링-결과.md) | 기준 검사·변경 결과·보류 사항                         |
 
+[CCAR-P 한국어 노트 작업 이어가기](docs/ccar-p-notes-handoff.md)에서 상세 번역의 검수 현황과 로컬 보기 재개 절차를 확인할 수 있습니다.
+
 ## 개발
 
 ```
