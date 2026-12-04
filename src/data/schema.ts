@@ -70,6 +70,7 @@ export const examSchema = z
             title: text,
             description: z.string().optional(),
             home: text,
+            renamedNotes: z.record(z.string(), text).optional(),
             sections: z
               .array(z.object({ first: z.int().positive(), last: z.int().positive(), title: text }))
               .optional(),
